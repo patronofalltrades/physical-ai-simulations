@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-08 — founding GTM field guide and deployment evidence
+
+- Added the deployment-decision report in Markdown and PDF, the 14-page visual field guide and the robotics stack diagram.
+- Connected the GTM briefs, target accounts and companion research through the README and first-pilot guide. Clarified the public status of Trekion’s evaluation product.
+- Added 11 sourced observations and planning figures to the curated data. Extended bibliography generation to both reports and the GTM briefs.
+
 ## 2026-12-08: initial research drop
 
 - Full robotics simulation market report (9 sections, insights, open questions, interview list).

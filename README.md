@@ -1,88 +1,41 @@
-# Physical AI simulation: market intelligence for Trekion GTM
+# Physical AI simulation research for Trekion GTM
 
-Research base on the robotics simulation market (physics simulators, synthetic data, digital twins, sim-to-real, world models, and policy evaluation), organised for go-to-market work at [Trekion](https://trekion.ai/), a "failure intelligence for physical AI" company.
+A working research repository for Hanif Ramadhan’s founding GTM role at [Trekion](https://trekion.ai/). Use it to understand the simulation stack, qualify a buyer’s failure case and design a paid pilot. The research snapshot is dated **8 December 2026**. Commercial proposals and margin scenarios are the author’s working hypotheses.
 
-**As of December 8, 2026.** Every number links to its source and carries a label: **[Fact]**, **[Est]** (estimate or calculation) or **[Opinion]**, with confidence **H/M/L**. Sources older than 12 months are tagged **[>12mo]**.
+**Start with a failure the buyer can show you.** Trekion’s audit documents a simulated drawer task that passed when the wrong drawer moved. Bring that example to a first call and ask for one case the prospect’s own tests scored incorrectly. Trekion shows environment reconstruction, SimReady assets and demonstration augmentation publicly. Its evaluation page labels the product **in development**. [Benchmark audit](https://trekion.ai/blog/sim-benchmark-audit) · [Offerings](https://trekion.ai/) · [Evaluation status](https://trekion.ai/products/eval)
 
-## The headline
+[**Open the 14-page visual field guide**](docs/gtm/visuals/field-guide.pdf) · [**Prepare a discovery call**](docs/gtm/05-first-pilot.md) · [**Look up a sourced number**](data/key-numbers.csv)
 
-**Sell evidence, not simulation.** NVIDIA made the simulator free (Omniverse for production since May 2026; Isaac Sim/Lab are Apache 2.0). What buyers still lack is proof that a robot policy will work on *their* floor, and re-proof every time the policy, robot or site changes:
+![Where Trekion fits between the robot OEM, data team, simulation engine and release owner](docs/gtm/visuals/robotics-stack.png)
 
-- Sim-to-real correlation decays: SIMPLER fell from Pearson **0.92 to ~0.40** on 2026 policies ([arXiv 2606.10366](https://arxiv.org/html/2606.10366v1)).
-- The lab-to-site gap is bigger still: Dyna's models passed **~100% in-house but 46% / 87% at customer sites** ([Dyna-2](https://www.dyna.co/dyna-2)).
-- Nobody owns site acceptance, change re-validation or simulation evidence for certifiers. The **EU Machinery Regulation applies from 20 Jan 2027** ([EUR-Lex](https://eur-lex.europa.eu/eli/reg/2023/1230/2026-07-27/eng)).
-- The market is **hundreds of millions, not billions**: analysts put robotics simulation software at $0.6–1.9B (2025) and disagree by up to 92x on "physical AI".
+## Use the research
 
-Trekion's public product (site twins, failure-case eval, sim-calibrated synthetic data) maps directly onto these gaps. See the [GTM brief](docs/gtm/01-trekion-gtm-brief.md).
-
-## Start here
-
-| If you need… | Open |
+| What you are doing | Where to go |
 |---|---|
-| The GTM argument on one page | [`docs/gtm/01-trekion-gtm-brief.md`](docs/gtm/01-trekion-gtm-brief.md) |
-| Who to sell to, personas, discovery questions | [`docs/gtm/02-icp-and-segments.md`](docs/gtm/02-icp-and-segments.md) |
-| How to position against NVIDIA, Lightwheel, Bifrost, Antioch, Applied Intuition… | [`docs/gtm/03-competitive-battlecards.md`](docs/gtm/03-competitive-battlecards.md) |
-| Named accounts, partners, and a 30-day GTM test | [`docs/gtm/04-target-accounts-and-plan.md`](docs/gtm/04-target-accounts-and-plan.md) |
-| Numbers for a deck or an email | [`data/key-numbers.csv`](data/key-numbers.csv) |
-| The full sourced report (9 sections, ~13k words) | [`docs/report/robotics-simulation-market-report.md`](docs/report/robotics-simulation-market-report.md) |
-| Every table from the report as CSV | [`data/tables/`](data/tables/) |
-| All 700+ cited sources | [`references/bibliography.md`](references/bibliography.md) · [`references/sources.csv`](references/sources.csv) |
-| The raw research notes behind the report | [`research-notes/`](research-notes/) |
+| Getting up to speed across all nine sections | [Visual field guide](docs/gtm/visuals/field-guide.pdf), including a linked reading map of 27 papers |
+| Preparing for a conversation with the founders | [GTM brief](docs/gtm/01-trekion-gtm-brief.md) and [first-pilot scope and product status](docs/gtm/05-first-pilot.md) |
+| Choosing between manipulation labs and industrial integrators | [Customer profiles and discovery questions](docs/gtm/02-icp-and-segments.md) and [named accounts and outreach plan](docs/gtm/04-target-accounts-and-plan.md) |
+| Understanding the buyer’s alternatives | [Competitive battlecards](docs/gtm/03-competitive-battlecards.md) and [positioning matrix](data/tables/s2-positioning-matrix.csv) |
+| Checking a claim for an email or deck | [Curated numbers](data/key-numbers.csv), [searchable source register](references/sources.csv) and [human-readable bibliography](references/bibliography.md) |
+| Investigating the broader market | [Original market landscape](docs/report/robotics-simulation-market-report.md), [extracted tables](data/tables/) and [underlying research notes](research-notes/) |
+| Designing a site-specific validation test | [Deployment-decision report](docs/report/deployment-decision.md) or its [printable PDF](docs/report/deployment-decision.pdf) |
 
-## Repository layout
+## Three numbers to use carefully
 
-```
-.
-├── README.md
-├── docs/
-│   ├── gtm/                  Trekion-specific GTM brief, ICP, battlecards, accounts
-│   └── report/               Full market report (source of truth for numbers)
-├── data/
-│   ├── key-numbers.csv       Curated, sourced figures with confidence and GTM use
-│   └── tables/               31 CSVs auto-extracted from the report's tables
-├── references/
-│   ├── bibliography.md       702 unique sources, grouped by where first cited
-│   └── sources.csv           Same, machine-readable
-├── research-notes/           8 raw research notes (fact/estimate/opinion tagged)
-├── scripts/
-│   └── build_data.py         Rebuilds data/tables and references from the markdown
-└── CHANGELOG.md
-```
+| Observation | What it changes in a sales conversation |
+|---|---|
+| In one industrial navigation study, real-world success rose from **65.3% to 91.7%** across four scenarios after adding site-twin training and Cosmos augmentation. The authors report an **8.3 percentage-point** gap to the production stack. | Ask to compare with the installed controller on a held-out task. These are study results for a specific setup. [Industrial AMR study](https://arxiv.org/abs/2610.28432) |
+| Two publishers estimated **$616M** and **$1.94B** for 2025 robotic simulation software. The higher estimate includes testing, training, maintenance and related services. | State the publisher and scope when quoting a market size. Build the reachable segment from accounts, qualifying tasks per year and proposed price. [Global Info Research](https://www.marketresearch.com/GlobalInfoResearch-v4117/Global-Robotic-Simulation-Software-Company-46032946/) · [The Business Research Company](https://www.thebusinessresearchcompany.com/report/robot-simulation-software-market-report) |
+| An illustrative **$7,500** pilot reaches **60%** gross margin at **22 delivery hours**, given $75/hour labor and $1,350 in other direct costs. | Validate integration time on the second job. Trekion’s actual margins, contract prices and willingness to pay require internal data or customer evidence. [Calculation and scope](docs/gtm/05-first-pilot.md) |
 
-## Report contents
+## How the two reports fit together
 
-1. Where simulation sits in the robotics stack (with a stack diagram and boundary owners)
-2. Competitive landscape across eight categories, plus a positioning matrix
-3. Technology: physics engines, rendering, GPU-parallel sim, world models, real-to-sim, asset pipelines
-4. Unit economics and market size: pricing, compute, data and asset costs, margins, willingness to pay
-5. Approaches compared: pure-sim RL, co-training, real-to-sim, world models, sim augmentation, sim as eval
-6. 29 research papers by theme, with arXiv links
-7. Key opinion leaders, including contrarians
-8. Key players, open-source projects and investors
-9. Product ideas, ranking and a 30-day validation plan
+The original landscape covers platforms, industrial incumbents, startups, investors and alternative entry strategies. The attached deployment report brings an operator’s view of AMR acceptance, paired physical trials, failure modes and cost sensitivities. The founding-GTM field guide translates that work into customer questions. The reports have overlapping paper lists and different commercial scenarios. Counts and market estimates should be compared within their original scope.
 
-Plus top insights, open questions and an interview list.
+## Maintaining this repository
 
-## How this was made
+- Update the relevant Markdown source first. The original landscape drives the generated tables. Both reports, the research notes and the GTM briefs contribute citations to the bibliography. Rebuild from the repository root with `python3 scripts/build_data.py`.
+- Maintain [key-numbers.csv](data/key-numbers.csv) by hand. Include the unit, scope, date, evidence type, confidence and source. A dated price is a snapshot. A funding announcement supports the round, while paid deployment requires separate evidence. [Data conventions](data/README.md)
+- Published facts, third-party estimates and proposed pilots serve different purposes. The reports flag aging evidence, unresolved pricing or funding discrepancies and missing commercial data. Follow the cited original before reusing a number externally.
+- [Changelog](CHANGELOG.md) · Maintained by [@patronofalltrades](https://github.com/patronofalltrades).
 
-Eight parallel research tracks on 2026-12-08 (stack and approaches, platform vendors, startups and investors, technology, unit economics, eval-layer gaps, papers, opinion leaders) were synthesised into the report. Primary sources were preferred: vendor docs and licensing pages, SEC filings, press releases, arXiv abstract pages, standards bodies and EUR-Lex. Aggregator sources are labelled.
-
-## Caveats
-
-- **Known conflicts are shown, not resolved:** Omniverse licensing (free per docs vs $4,500/GPU/yr on a product page), Lightwheel's orders, valuation and headcount.
-- **Unverified items are excluded or flagged,** including a reported Lightwheel Series B and one company's customer list. An unverified claim about an NVIDIA leadership change was removed from the published notes.
-- **Market sizes are low–medium confidence;** price points for Trekion are hypotheses to test, not findings.
-- **Trekion facts come only from its public website, LinkedIn and Crunchbase.** Nothing here reflects internal Trekion data or plans.
-- **Biggest evidence gaps:** facility-scale twin build times, AMR fleet sim-vs-actual data, notified-body procedures for ML safety functions, and public prices for real-robot eval as a service.
-
-## Rebuilding the data
-
-```bash
-python3 scripts/build_data.py   # standard library only
-```
-
-Regenerates `data/tables/*.csv` and `references/*` from the report and notes. Edit the markdown, not the generated files.
-
-## Maintainer
-
-[@patronofalltrades](https://github.com/patronofalltrades)

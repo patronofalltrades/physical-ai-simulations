@@ -2,6 +2,8 @@
 
 *As of 2026-12-08. Built on the full report in [`docs/report/`](../report/robotics-simulation-market-report.md). Labels: **[Fact]** sourced, **[Est]** estimate or calculation, **[Opinion]** analysis; confidence H/M/L.*
 
+**Product status.** Trekion labels the [evaluation workflow](https://trekion.ai/products/eval) as in development. Treat the positioning and packages below as discovery hypotheses. The [first-pilot guide](05-first-pilot.md) distinguishes public examples, proposed deliverables and customer proof.
+
 ## The one-line takeaway
 
 **Sell evidence, not simulation.** Simulators are now free. The money is in proving that a policy will work on a specific floor, and in re-proving it every time the policy, the robot or the site changes. Trekion's product is already aimed at this: failure cases, repeatable eval suites and site-specific twins [Opinion, M–H].
@@ -22,7 +24,7 @@ Trekion describes itself as "failure intelligence for physical AI" ([trekion.ai]
 
 | Gap in the market (report section) | Trekion capability | GTM implication [Opinion, M] |
 |---|---|---|
-| No one owns site acceptance or change re-validation (§1, §9) | Site twins + failures → new scenarios + regression across checkpoints | Lead message for industrial operators and AMR/humanoid deployers |
+| Opportunity to test demand for independent site acceptance or change re-validation (§1, §9) | Site twins + failures → new scenarios + regression across checkpoints | Lead message for industrial operators and AMR/humanoid deployers |
 | Sim-to-real correlation is unproven and decays (§5) | Calibration of sim against recorded real runs | Publish correlation numbers per customer task; make "measured, not claimed" the brand |
 | Lab eval is expensive: 2,500+ rollouts and 100+ human hours for one OpenVLA eval (§4) | Repeatable sim suites, agent-built failure cases | ROI story: robot-hours and human-hours swapped for GPU-hours |
 | Real teleop data costs $28–1,200 per hour; labs still buy it (§4) | Multiply existing demos in calibrated sim | Land-and-expand: data multiplication funds the eval relationship, not the other way round |

@@ -1,20 +1,20 @@
 url,label,domain,first_cited_in,section,cited_count
-https://docs.isaacsim.omniverse.nvidia.com/latest/common/license-faq.html,FAQ,docs.isaacsim.omniverse.nvidia.com,report,Executive summary (the verdict),7
-https://docs.omniverse.nvidia.com/ov/latest/common/NVIDIA_Omniverse_License_Agreement.html,licensing,docs.omniverse.nvidia.com,report,Executive summary (the verdict),6
+https://docs.isaacsim.omniverse.nvidia.com/latest/common/license-faq.html,FAQ,docs.isaacsim.omniverse.nvidia.com,report,Executive summary (the verdict),8
+https://docs.omniverse.nvidia.com/ov/latest/common/NVIDIA_Omniverse_License_Agreement.html,licensing,docs.omniverse.nvidia.com,report,Executive summary (the verdict),8
 https://www.forbes.com/sites/josipamajic/2026/06/30/world-model-startups-raise-3-billion-vcs-bet-beyond-llms/,Forbes,forbes.com,report,Executive summary (the verdict),7
-https://arxiv.org/html/2606.10366v1,arXiv 2606.10366,arxiv.org,report,Executive summary (the verdict),4
-https://www.dyna.co/dyna-2,Dyna-2,dyna.co,report,Executive summary (the verdict),4
-https://eur-lex.europa.eu/eli/reg/2023/1230/2026-07-27/eng,EUR-Lex,eur-lex.europa.eu,report,Executive summary (the verdict),3
+https://arxiv.org/html/2606.10366v1,arXiv 2606.10366,arxiv.org,report,Executive summary (the verdict),5
+https://www.dyna.co/dyna-2,Dyna-2,dyna.co,report,Executive summary (the verdict),6
+https://eur-lex.europa.eu/eli/reg/2023/1230/2026-07-27/eng,EUR-Lex,eur-lex.europa.eu,report,Executive summary (the verdict),5
 https://blogs.nvidia.com/blog/three-computers-robotics/,NVIDIA Blog,blogs.nvidia.com,report,"Simulation is the hub, but the hub is not where the money settles",3
-https://nvidianews.nvidia.com/news/nvidia-and-global-robotics-leaders-take-physical-ai-to-the-real-world,"NVIDIA Newsroom, Mar 2026",nvidianews.nvidia.com,report,"Simulation is the hub, but the hub is not where the money settles",18
-https://developer.nvidia.com/blog/newton-adds-contact-rich-manipulation-and-locomotion-capabilities-for-industrial-robotics/,NVIDIA Technical Blog,developer.nvidia.com,report,"Simulation is the hub, but the hub is not where the money settles",13
-https://www.figure.ai/news/helix-02,Figure,figure.ai,report,"Simulation is the hub, but the hub is not where the money settles",3
+https://nvidianews.nvidia.com/news/nvidia-and-global-robotics-leaders-take-physical-ai-to-the-real-world,"NVIDIA Newsroom, Mar 2026",nvidianews.nvidia.com,report,"Simulation is the hub, but the hub is not where the money settles",19
+https://developer.nvidia.com/blog/newton-adds-contact-rich-manipulation-and-locomotion-capabilities-for-industrial-robotics/,NVIDIA Technical Blog,developer.nvidia.com,report,"Simulation is the hub, but the hub is not where the money settles",14
+https://www.figure.ai/news/helix-02,Figure,figure.ai,report,"Simulation is the hub, but the hub is not where the money settles",7
 https://www.agilityrobotics.com/content/training-a-whole-body-control-foundation-model,Agility,agilityrobotics.com,report,"Simulation is the hub, but the hub is not where the money settles",3
 https://bostondynamics.com/blog/training-a-humanoid-robot-for-hard-work/,Boston Dynamics,bostondynamics.com,report,"Simulation is the hub, but the hub is not where the money settles",5
 https://sequoiacap.com/podcast/training-general-robots-for-any-task-physical-intelligences-karol-hausman-and-tobi-springenberg,Sequoia podcast,sequoiacap.com,report,"Simulation is the hub, but the hub is not where the money settles",5
 https://arxiv.org/html/2510.03342v3,arXiv 2510.03342,arxiv.org,report,"Simulation is the hub, but the hub is not where the money settles",4
 https://blogs.nvidia.com/blog/mega-omniverse-blueprint/,NVIDIA Mega blueprint,blogs.nvidia.com,report,Stack map,3
-https://www.dyna.co/research/scaling-customer-deployments,Dyna,dyna.co,report,Stack map,4
+https://www.dyna.co/research/scaling-customer-deployments,Dyna,dyna.co,report,Stack map,5
 https://arxiv.org/abs/2501.02902,arXiv 2501.02902,arxiv.org,report,Who owns each boundary,3
 https://www.intrinsic.ai/blog/posts/introducing-intrinsic-core,Intrinsic,intrinsic.ai,report,Who owns each boundary,4
 https://activantcapital.com/pdfs/activant-research-no-common-crawl-for-robots.pdf,Activant,activantcapital.com,report,Where value accrues: published views lean toward the closed loop,3
@@ -32,59 +32,59 @@ https://www.ctrltechdaily.com/nvidia-physical-ai-revenue-q3-fy2027-disclosed/,ca
 https://github.com/google-deepmind/mujoco/discussions/3773,GitHub #3773,github.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",4
 https://github.com/google-deepmind/mujoco_warp/,mujoco_warp,github.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",4
 https://unity.com/products/unity-industry,Unity,unity.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",4
-https://unity.com/blog/unity-simulation-pro-early-access,blog,unity.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",4
+https://unity.com/blog/unity-simulation-pro-early-access,blog,unity.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",5
 https://robot24.com/unity-opens-simulation-pro-early-access-for-robotics-developers,Robot24,robot24.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",2
 https://www.unrealengine.com/en-US/license,license,unrealengine.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",4
 https://www.unrealengine.com/spotlights/ue5-is-becoming-the-platform-of-choice-for-robotics-simulation,Epic,unrealengine.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",5
 https://github.com/isaac-sim/IsaacLab/releases/tag/v3.0.0,release,github.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",5
-https://arxiv.org/abs/2511.04831,arXiv 2511.04831,arxiv.org,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",6
-https://forums.developer.nvidia.com/t/2025-feedback-request-from-isaac-sim-users/322175/44,forum,forums.developer.nvidia.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
+https://arxiv.org/abs/2511.04831,arXiv 2511.04831,arxiv.org,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",9
+https://forums.developer.nvidia.com/t/2025-feedback-request-from-isaac-sim-users/322175/44,forum,forums.developer.nvidia.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",5
 https://gazebosim.org/docs/latest/releases/,Gazebo,gazebosim.org,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",2
 https://arxiv.org/abs/2607.13059,GPUSimBench,arxiv.org,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",5
 https://carla.org/2026/11/17/release-1.0/,CARLA,carla.org,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
 https://drake.mit.edu/release_notes/release_notes.html,Drake,drake.mit.edu,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",2
 https://physicalfleet.io/physical-ai-simulation/pybullet,physicalfleet,physicalfleet.io,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",2
 https://www.roboticsfieldguide.com/reference/software/,Robotics Field Guide,roboticsfieldguide.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",6
-https://robotscope.net/companies/lightwheel-intelligence/,RobotScope,robotscope.net,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",6
-https://dclawai.com/en/reports/lightwheel-physics-ai-2026/,DClaw,dclawai.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",8
+https://robotscope.net/companies/lightwheel-intelligence/,RobotScope,robotscope.net,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",7
+https://dclawai.com/en/reports/lightwheel-physics-ai-2026/,DClaw,dclawai.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",9
 https://www.bifrost.ai/blog/synthetic-data-platforms-compared/,Bifrost comparison,bifrost.ai,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",14
 https://www.duality.ai/product,Duality,duality.ai,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",2
-https://docs.manifold.bifrost.ai/pricing,pricing,docs.manifold.bifrost.ai,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
+https://docs.manifold.bifrost.ai/pricing,pricing,docs.manifold.bifrost.ai,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",5
 https://rendered.ai/pricing/,Rendered.ai,rendered.ai,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
 https://www.21jingji.com/article/20260413/herald/4d88d8a81b863d260efb042da8f511ed.html,21jingji,21jingji.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",4
 https://rss.globenewswire.com/news-release/2026/11/6/3397485/0/en/physicl-raises-10-million-to-solve-physical-ai-s-edge-case-gap.html,GlobeNewswire,rss.globenewswire.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
 https://ndotlight.com/newsroom/n.dot.light-raises-about-10.6-million-to-scale-its-physical-ai-simulation-data-infrastructure,NdotLight,ndotlight.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
 https://finder.startupnationcentral.org/company_page/datagen-technologies,Startup Nation,finder.startupnationcentral.org,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",2
 https://pitchbook.com/profiles/company/434524-78,PitchBook,pitchbook.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",2
-https://www.siemens.com/en-gb/products/tecnomatix/offerings/compare-process-simulate-x-software/,Siemens,siemens.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
+https://www.siemens.com/en-gb/products/tecnomatix/offerings/compare-process-simulate-x-software/,Siemens,siemens.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",4
 https://press.siemens.com/global/en/pressrelease/outstanding-fiscal-2026-performance-industrial-ai-drive-future-growth,Siemens,press.siemens.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
 https://investor.3ds.com/static-files/836f5d88-e042-43be-a085-f099ca534316,Q3 call,investor.3ds.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
 https://www.machinedesign.com/cad-cam-software/news/55420248/rockwell-automation-rockwell-integrates-emulate3d-virtual-twin-software-with-nvidia-omniverse,Machine Design,machinedesign.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
 https://www.visualcomponents.com/de/blog/fertigungssimulation-worauf-du-2026-achten-solltest/,VC,visualcomponents.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
-https://robodk.com/pricing,RoboDK,robodk.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",6
-https://www.hairobotics.com/solutions/haiq-software,Hai,hairobotics.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",2
-https://ottomotors.com/blog/ama-design-stage-of-deployment/,OTTO,ottomotors.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
+https://robodk.com/pricing,RoboDK,robodk.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",10
+https://www.hairobotics.com/solutions/haiq-software,Hai,hairobotics.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
+https://ottomotors.com/blog/ama-design-stage-of-deployment/,OTTO,ottomotors.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",4
 https://fsstudio.com/robotic-simulation-services/,FS Studio,fsstudio.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",4
-https://www.appliedintuition.com/blog/series-f,Applied,appliedintuition.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",5
+https://www.appliedintuition.com/blog/series-f,Applied,appliedintuition.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",6
 https://www.investing.com/news/stock-market-news/applied-intuition-in-talks-to-raise-15b-at-30b-valuation-bloomberg-reports-5019616,Investing.com,investing.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",4
-https://www.appliedintuition.com/press-releases/applied-intuition-launches-dana,Applied PR,appliedintuition.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",2
+https://www.appliedintuition.com/press-releases/applied-intuition-launches-dana,Applied PR,appliedintuition.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",4
 https://www.foretellix.com/nvidia-halos/,Foretellix,foretellix.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",5
-https://www.calcalistech.com/ctechnews/article/hjjj7b6vzx,Ctech,calcalistech.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
+https://www.calcalistech.com/ctechnews/article/hjjj7b6vzx,Ctech,calcalistech.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",4
 https://runway.com/research/accelerating-robot-policy-evaluation,Runway,runway.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
 https://www.moonlakeai.com/,Moonlake,moonlakeai.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
 https://www.humanoidsdaily.com/news/tesla-ai-chief-details-unified-world-simulator-for-fsd-and-optimus,Humanoids Daily,humanoidsdaily.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",2
 https://arstechnica.com/google/2026/02/waymo-leverages-genie-3-to-create-a-world-model-for-self-driving-cars/,Ars Technica,arstechnica.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",2
 https://www.amazon.jobs/en/jobs/10470562/applied-scientist-ii-robotics-simulation-amazon-robotics-r-d,Amazon job,amazon.jobs,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",2
-https://techcrunch.com/2026/05/06/khosla-backed-robotics-startup-genesis-ai-has-gone-full-stack-demo-shows/,TechCrunch,techcrunch.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",5
-https://developer.nvidia.com/blog/simplify-generalist-robot-policy-evaluation-in-simulation-with-nvidia-isaac-lab-arena/,NVIDIA,developer.nvidia.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",4
-https://nvidianews.nvidia.com/news/nvidia-announces-halos-for-robotics-the-industrys-first-full-stack-safety-system-for-physical-ai,NVIDIA,nvidianews.nvidia.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",2
+https://techcrunch.com/2026/05/06/khosla-backed-robotics-startup-genesis-ai-has-gone-full-stack-demo-shows/,TechCrunch,techcrunch.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",6
+https://developer.nvidia.com/blog/simplify-generalist-robot-policy-evaluation-in-simulation-with-nvidia-isaac-lab-arena/,NVIDIA,developer.nvidia.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",6
+https://nvidianews.nvidia.com/news/nvidia-announces-halos-for-robotics-the-industrys-first-full-stack-safety-system-for-physical-ai,NVIDIA,nvidianews.nvidia.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
 https://www.lightwheel.ai/robofinals,Lightwheel,lightwheel.ai,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",6
-https://antioch.com/blog/series-a,Antioch,antioch.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
+https://antioch.com/blog/series-a,Antioch,antioch.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",4
 https://robottoday.com/suppliers-discovery/robocurve,RobotToday,robottoday.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
 https://www.startup.eu/investments/positronic-robotics-2-m-pre-seed-09-2026,Startup.eu,startup.eu,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
 https://industrialcorp.beehiiv.com/p/safeworld-robot-safety-simulation-stealth-launch,Robot Report,industrialcorp.beehiiv.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",4
 https://www.goerie.com/press-release/story/45670/parallax-worlds-raises-49m-to-stress-test-robots-before-they-hit-the-factory-floor/,Parallax,goerie.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",3
-https://www.marketscale.com/industries/industrial-iot/tv-sd-says-simulated-robot-safety-checks-could-start-production-up-to-30-sooner,MarketScale,marketscale.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",7
+https://www.marketscale.com/industries/industrial-iot/tv-sd-says-simulated-robot-safety-checks-could-start-production-up-to-30-sooner,MarketScale,marketscale.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",10
 https://www.certisto.com/,Certisto,certisto.com,report,"Eight categories, one pattern: everyone now builds on top of NVIDIA",2
 https://forums.developer.nvidia.com/t/isaac-sim-6-0-general-availability/372621,NVIDIA forum,forums.developer.nvidia.com,report,Physics engines consolidated around MuJoCo semantics and Newton,3
 https://mujoco.readthedocs.io/en/4.0.0/changelog.html,changelog,mujoco.readthedocs.io,report,Physics engines consolidated around MuJoCo semantics and Newton,3
@@ -99,8 +99,8 @@ https://research.nvidia.com/labs/cosmos-lab/cosmos-predict2.5/,Cosmos Lab,resear
 https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/,DeepMind,deepmind.google,report,"Neural and generative simulation: credible for ranking, not for physics",7
 https://ieeexplore.ieee.org/document/11663588,IEEE survey,ieeexplore.ieee.org,report,"Neural and generative simulation: credible for ranking, not for physics",4
 https://arxiv.org/html/2512.10675,arXiv 2512.10675,arxiv.org,report,"Neural and generative simulation: credible for ranking, not for physics",5
-https://arxiv.org/html/2605.29360,arXiv 2605.29360,arxiv.org,report,"Neural and generative simulation: credible for ranking, not for physics",4
-https://doi.org/10.15607/rss.2026.xxii.062,RSS 2026,doi.org,report,"Neural and generative simulation: credible for ranking, not for physics",7
+https://arxiv.org/html/2605.29360,arXiv 2605.29360,arxiv.org,report,"Neural and generative simulation: credible for ranking, not for physics",6
+https://doi.org/10.15607/rss.2026.xxii.062,RSS 2026,doi.org,report,"Neural and generative simulation: credible for ranking, not for physics",8
 https://www.linkedin.com/posts/yann-lecun_world-model-world-simulator-video-generation-activity-7426976812074807296-EA0g,LinkedIn,linkedin.com,report,"Neural and generative simulation: credible for ranking, not for physics",2
 https://arxiv.org/html/2606.28276v4,arXiv 2606.28276,arxiv.org,report,"Real-to-sim reached ""under an hour per tabletop scene""",3
 https://developer.nvidia.com/omniverse/nurec,NuRec,developer.nvidia.com,report,"Real-to-sim reached ""under an hour per tabletop scene""",2
@@ -118,7 +118,7 @@ https://www.nvidia.com/en-us/omniverse/enterprise.md,nvidia.com,nvidia.com,repor
 https://docs.nvidia.com/ai-enterprise/planning-resource/licensing-guide/latest/pricing.html,NVIDIA pricing guide,docs.nvidia.com,report,"The licence pool collapsed to zero; money sits in GPUs, assets, data and services",3
 https://www.siemens.com/en-us/products/tecnomatix/offerings/compare-plant-simulation-x-software/,Siemens,siemens.com,report,"The licence pool collapsed to zero; money sits in GPUs, assets, data and services",2
 https://www.visualcomponents.com/blog/manufacturing-simulation-software-what-to-look-for-in-2026/,Visual Components,visualcomponents.com,report,"The licence pool collapsed to zero; money sits in GPUs, assets, data and services",2
-https://simready.com/,simready.com,simready.com,report,"The licence pool collapsed to zero; money sits in GPUs, assets, data and services",2
+https://simready.com/,simready.com,simready.com,report,"The licence pool collapsed to zero; money sits in GPUs, assets, data and services",3
 https://developer.nvidia.com/blog/closing-the-sim-to-real-gap-training-spot-quadruped-locomotion-with-nvidia-isaac-lab/,NVIDIA,developer.nvidia.com,report,Compute per run is cheap for skills and expensive for foundation models,2
 https://arxiv.org/pdf/2512.01996,arXiv 2512.01996,arxiv.org,report,Compute per run is cheap for skills and expensive for foundation models,2
 https://arxiv.org/html/2503.14734,arXiv 2503.14734,arxiv.org,report,Compute per run is cheap for skills and expensive for foundation models,2
@@ -126,7 +126,7 @@ https://github.com/epoch-research/robotic-manipulation-compute/blob/main/data/Ro
 https://github.com/Physical-Intelligence/openpi/blob/main/examples/droid/README_train.md,openpi,github.com,report,Compute per run is cheap for skills and expensive for foundation models,2
 https://nvidia-cosmos.github.io/cosmos-predict2/documentations/performance.html,Cosmos perf guide,nvidia-cosmos.github.io,report,Compute per run is cheap for skills and expensive for foundation models,2
 https://arxiv.org/html/2607.01060v4,"RoboWorld, arXiv 2607.01060",arxiv.org,report,Compute per run is cheap for skills and expensive for foundation models,4
-https://lambda.ai/pricing,Lambda,lambda.ai,report,Compute per run is cheap for skills and expensive for foundation models,2
+https://lambda.ai/pricing,Lambda,lambda.ai,report,Compute per run is cheap for skills and expensive for foundation models,4
 https://www.coreweave.com/pricing,CoreWeave,coreweave.com,report,Compute per run is cheap for skills and expensive for foundation models,3
 https://datacentercensus.com/gpu-prices,Data Center Census,datacentercensus.com,report,Compute per run is cheap for skills and expensive for foundation models,2
 https://www.cheapestgpu.com/blog/nvidia-cosmos-3-gpu-requirements,CheapestGPU,cheapestgpu.com,report,Compute per run is cheap for skills and expensive for foundation models,4
@@ -138,15 +138,15 @@ https://www.akmondata.com/blog/teleoperation-data-collection-staffing,Akmon Data
 https://robottraining.jobs/research/robot-training-data-prices,RobotTraining.jobs,robottraining.jobs,report,"Sim, real and teleop data cost: 1–3 orders of magnitude apart, but labs still buy real data",6
 https://developer.nvidia.com/blog/building-a-synthetic-motion-generation-pipeline-for-humanoid-robot-learning/,NVIDIA,developer.nvidia.com,report,"Sim, real and teleop data cost: 1–3 orders of magnitude apart, but labs still buy real data",6
 https://arxiv.org/abs/2503.22634,arXiv 2503.22634,arxiv.org,report,"Sim, real and teleop data cost: 1–3 orders of magnitude apart, but labs still buy real data",3
-https://simxr.tech/packs/,SIM XR,simxr.tech,report,Asset and environment costs are services-heavy,3
+https://simxr.tech/packs/,SIM XR,simxr.tech,report,Asset and environment costs are services-heavy,4
 https://rigyd.com/best/3d-asset-sources-for-robotics-simulation/,Rigyd,rigyd.com,report,Asset and environment costs are services-heavy,2
-https://silentinfotech.com/blog/technology-solution-14/digital-twin-cost-771,Silent Infotech,silentinfotech.com,report,Asset and environment costs are services-heavy,3
-https://gradion.com/en/blog/digital-twin-manufacturing-cost-roi,Gradion,gradion.com,report,Asset and environment costs are services-heavy,2
+https://silentinfotech.com/blog/technology-solution-14/digital-twin-cost-771,Silent Infotech,silentinfotech.com,report,Asset and environment costs are services-heavy,4
+https://gradion.com/en/blog/digital-twin-manufacturing-cost-roi,Gradion,gradion.com,report,Asset and environment costs are services-heavy,3
 https://resources.sw.siemens.com/en-US/case-study-ferrero/,Siemens case,resources.sw.siemens.com,report,Asset and environment costs are services-heavy,2
-https://arxiv.org/html/2503.24278v2,AutoEval,arxiv.org,report,Evaluation cost is the clearest ROI story,6
+https://arxiv.org/html/2503.24278v2,AutoEval,arxiv.org,report,Evaluation cost is the clearest ROI story,7
 https://www.1x.tech/1x-world-model.pdf,1X report,1x.tech,report,Evaluation cost is the clearest ROI story,8
 https://toyotaresearchinstitute.github.io/lbm1/,TRI LBM,toyotaresearchinstitute.github.io,report,Evaluation cost is the clearest ROI story,2
-https://sacra.com/c/applied-intuition/,Sacra,sacra.com,report,Sales cycles and gross margins,3
+https://sacra.com/c/applied-intuition/,Sacra,sacra.com,report,Sales cycles and gross margins,4
 https://www.mckinsey.com/capabilities/operations/our-insights/operations-blog/its-the-last-it-ot-mile-that-matters-in-avoiding-industry-40s-pilot-purgatory,McKinsey,mckinsey.com,report,Sales cycles and gross margins,2
 https://literature.rockwellautomation.com/idc/groups/literature/documents/br/tce-br002_-en-p.pdf,Forrester/Rockwell,literature.rockwellautomation.com,report,Sales cycles and gross margins,2
 https://exponentialadvisory.io/insights/why-do-deep-tech-pilots-fail-to-convert-into-contracts,Exponential Advisory,exponentialadvisory.io,report,Sales cycles and gross margins,2
@@ -154,16 +154,16 @@ https://www.sec.gov/Archives/edgar/data/857005/000110465925124187/tm2526578d2_ar
 https://www.globenewswire.com/news-release/2025/02/19/3029197/9777/en/ansys-announces-q4-and-fy-2024-financial-results.html/,Ansys,globenewswire.com,report,Sales cycles and gross margins,2
 https://www.sec.gov/Archives/edgar/data/1810806/000181080626000011/unity-20251231.htm,Unity 10-K,sec.gov,report,Sales cycles and gross margins,2
 https://www.forbes.com/sites/iainmartin/2026/02/12/applied-intuition-billionaires-plan-to-bring-self-driving-tech-to-everything-that-moves/,Forbes,forbes.com,report,Sales cycles and gross margins,2
-https://job-boards.greenhouse.io/mavenrobotics/jobs/5456483008,Greenhouse,job-boards.greenhouse.io,report,"Willingness to pay by segment, including Southeast Asia",3
-https://jobs.ashbyhq.com/genki/00518336-abd4-418e-9909-e78aeac620ce/application,Ashby,jobs.ashbyhq.com,report,"Willingness to pay by segment, including Southeast Asia",3
-https://www.physicalai.jobs/apptronik/staff-software-engineer-ml,physicalai.jobs,physicalai.jobs,report,"Willingness to pay by segment, including Southeast Asia",2
-https://vcmaps.com/maps/humanoid-robotics,VC Maps,vcmaps.com,report,"Willingness to pay by segment, including Southeast Asia",6
+https://job-boards.greenhouse.io/mavenrobotics/jobs/5456483008,Greenhouse,job-boards.greenhouse.io,report,"Willingness to pay by segment, including Southeast Asia",4
+https://jobs.ashbyhq.com/genki/00518336-abd4-418e-9909-e78aeac620ce/application,Ashby,jobs.ashbyhq.com,report,"Willingness to pay by segment, including Southeast Asia",4
+https://www.physicalai.jobs/apptronik/staff-software-engineer-ml,physicalai.jobs,physicalai.jobs,report,"Willingness to pay by segment, including Southeast Asia",4
+https://vcmaps.com/maps/humanoid-robotics,VC Maps,vcmaps.com,report,"Willingness to pay by segment, including Southeast Asia",7
 https://youshouldautomatethat.tech/en/blog/warehouse-robot-thailand-2026/,Youshouldautomatethat,youshouldautomatethat.tech,report,"Willingness to pay by segment, including Southeast Asia",2
 https://www.kenresearch.com/vietnam-warehouse-automation-market,Ken Research,kenresearch.com,report,"Willingness to pay by segment, including Southeast Asia",2
 https://www.aseanmachine.com/en/news/agv-amr-warehouse-robots-asean,ASEAN Machine,aseanmachine.com,report,"Willingness to pay by segment, including Southeast Asia",2
-https://www.mordorintelligence.com/industry-reports/south-east-asia-warehouse-automation-market,Mordor,mordorintelligence.com,report,"Willingness to pay by segment, including Southeast Asia",3
-https://finance.yahoo.com/technology/ai/articles/applied-intuition-talks-raise-1-173653699.html,Yahoo/Bloomberg,finance.yahoo.com,report,"Willingness to pay by segment, including Southeast Asia",4
-https://www.jiemian.com/article/13735539.html,Jiemian,jiemian.com,report,"Willingness to pay by segment, including Southeast Asia",4
+https://www.mordorintelligence.com/industry-reports/south-east-asia-warehouse-automation-market,Mordor,mordorintelligence.com,report,"Willingness to pay by segment, including Southeast Asia",4
+https://finance.yahoo.com/technology/ai/articles/applied-intuition-talks-raise-1-173653699.html,Yahoo/Bloomberg,finance.yahoo.com,report,"Willingness to pay by segment, including Southeast Asia",5
+https://www.jiemian.com/article/13735539.html,Jiemian,jiemian.com,report,"Willingness to pay by segment, including Southeast Asia",6
 https://www.qyresearch.com/reports/6128976/robotic-simulation-software,QY,qyresearch.com,report,"Market size: hundreds of millions, with analysts 3x to 92x apart",2
 https://www.researchandmarkets.com/reports/6241507/robot-simulation-software-global-market-report,R&M,researchandmarkets.com,report,"Market size: hundreds of millions, with analysts 3x to 92x apart",2
 https://www.abiresearch.com/press/rapid-prototyping-training-and-product-testing-drive-a-us14-billion-robotics-simulation-software-market-by-2030,ABI,abiresearch.com,report,"Market size: hundreds of millions, with analysts 3x to 92x apart",3
@@ -185,13 +185,13 @@ https://www.skild.ai/blogs/reindustrial-revolution,Skild,skild.ai,report,Sim tra
 https://doi.org/10.48550/arxiv.2505.09601,arXiv 2505.09601,doi.org,report,Sim trains bodies; real data trains skills; sim and world models increasingly grade both,2
 https://doi.org/10.1109/icra55743.2025.11128339,ICRA 2025,doi.org,report,Sim trains bodies; real data trains skills; sim and world models increasingly grade both,2
 https://www.nvidia.com/en-us/case-studies/agility-robotics-digit-humanoid-robot/,NVIDIA case,nvidia.com,report,Sim trains bodies; real data trains skills; sim and world models increasingly grade both,3
-https://www.kiongroup.com/en/Press/Press-Releases/Press-Releases-Detail.html?id=2954666,KION,kiongroup.com,report,Sim trains bodies; real data trains skills; sim and world models increasingly grade both,2
+https://www.kiongroup.com/en/Press/Press-Releases/Press-Releases-Detail.html?id=2954666,KION,kiongroup.com,report,Sim trains bodies; real data trains skills; sim and world models increasingly grade both,3
 https://nvidianews.nvidia.com/news/nvidia-powers-humanoid-robot-industry-with-cloud-to-robot-computing-platforms-for-physical-ai,NVIDIA,nvidianews.nvidia.com,report,Sim trains bodies; real data trains skills; sim and world models increasingly grade both,3
 https://raw.githubusercontent.com/mlresearch/v305/main/assets/jang25a/jang25a.pdf,CoRL 2025,raw.githubusercontent.com,report,Sim trains bodies; real data trains skills; sim and world models increasingly grade both,2
 https://www.1x.tech/discover/world-model-self-learning,1X,1x.tech,report,Sim trains bodies; real data trains skills; sim and world models increasingly grade both,4
 https://arxiv.org/abs/2511.16651,arXiv 2511.16651,arxiv.org,report,Sim trains bodies; real data trains skills; sim and world models increasingly grade both,4
-https://dagmont.com/resources/amr-deployment-from-commissioning-to-customer-acceptance/,Dagmont,dagmont.com,report,Sim trains bodies; real data trains skills; sim and world models increasingly grade both,4
-https://arxiv.org/abs/1703.06907,arXiv:1703.06907,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",2
+https://dagmont.com/resources/amr-deployment-from-commissioning-to-customer-acceptance/,Dagmont,dagmont.com,report,Sim trains bodies; real data trains skills; sim and world models increasingly grade both,5
+https://arxiv.org/abs/1703.06907,arXiv:1703.06907,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",3
 https://arxiv.org/abs/1910.07113,arXiv:1910.07113,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",2
 https://arxiv.org/abs/2010.11251,arXiv:2010.11251,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",2
 https://arxiv.org/abs/2502.01143,arXiv:2502.01143,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",2
@@ -202,17 +202,17 @@ https://arxiv.org/abs/2506.09985,arXiv:2506.09985,arxiv.org,report,"29 papers in
 https://arxiv.org/abs/2505.12705,arXiv:2505.12705,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",2
 https://doi.org/10.1109/IROS.2012.6386109,doi:10.1109/IROS.2012.6386109,doi.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",2
 https://arxiv.org/abs/2108.10470,arXiv:2108.10470,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",2
-https://arxiv.org/abs/2502.08844,arXiv:2502.08844,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",2
-https://arxiv.org/abs/2310.17596,arXiv:2310.17596,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",2
-https://arxiv.org/abs/2410.24185,arXiv:2410.24185,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",2
+https://arxiv.org/abs/2502.08844,arXiv:2502.08844,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",4
+https://arxiv.org/abs/2310.17596,arXiv:2310.17596,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",3
+https://arxiv.org/abs/2410.24185,arXiv:2410.24185,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",4
 https://arxiv.org/abs/2503.14734,arXiv:2503.14734,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",2
 https://arxiv.org/abs/2505.03233,arXiv:2505.03233,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",2
-https://arxiv.org/abs/2403.03949,arXiv:2403.03949,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",2
+https://arxiv.org/abs/2403.03949,arXiv:2403.03949,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",4
 https://arxiv.org/abs/2409.10161,arXiv:2409.10161,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",2
 https://arxiv.org/abs/2505.09601,arXiv:2505.09601,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",2
-https://arxiv.org/abs/2405.05941,arXiv:2405.05941,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",4
+https://arxiv.org/abs/2405.05941,arXiv:2405.05941,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",11
 https://arxiv.org/abs/2503.24278,arXiv:2503.24278,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",4
-https://arxiv.org/abs/2506.18123,arXiv:2506.18123,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",3
+https://arxiv.org/abs/2506.18123,arXiv:2506.18123,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",10
 https://arxiv.org/abs/2506.00613,arXiv:2506.00613,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",3
 https://arxiv.org/abs/2512.10675,arXiv:2512.10675,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",5
 https://arxiv.org/abs/2512.16881,arXiv:2512.16881,arxiv.org,report,"29 papers in six themes; the frontier moved from ""transfer"" to ""evaluate""",4
@@ -225,7 +225,7 @@ https://sergeylevine.substack.com/p/sporks-of-agi,Substack,sergeylevine.substack
 https://exa.ai/library/podcast/704cv1ktbwq/episode/b0r50q1xvjg,YC podcast,exa.ai,report,Four camps disagree about training but converge on one thing: sim for evaluation,2
 https://svicons.com/p/karol-hausman-physical-intelligence,Icons,svicons.com,report,Four camps disagree about training but converge on one thing: sim for evaluation,3
 https://www.science.org/doi/10.1126/scirobotics.aea7390,Science Robotics,science.org,report,Four camps disagree about training but converge on one thing: sim for evaluation,3
-https://news.berkeley.edu/2026/11/09/recent-advances-in-ai-are-creating-a-paradigm-shift-for-robotics/,Berkeley News,news.berkeley.edu,report,Four camps disagree about training but converge on one thing: sim for evaluation,5
+https://news.berkeley.edu/2026/11/09/recent-advances-in-ai-are-creating-a-paradigm-shift-for-robotics/,Berkeley News,news.berkeley.edu,report,Four camps disagree about training but converge on one thing: sim for evaluation,6
 https://rodneybrooks.com/predictions-scorecard-2026-january-01/,Scorecard,rodneybrooks.com,report,Four camps disagree about training but converge on one thing: sim for evaluation,3
 https://cail.columbia.edu/events/2026-02-06-lerrel-pinto,Columbia talk,cail.columbia.edu,report,Four camps disagree about training but converge on one thing: sim for evaluation,2
 https://jameskle.com/writes/frontiers-of-embodied-ai,write-up,jameskle.com,report,Four camps disagree about training but converge on one thing: sim for evaluation,2
@@ -238,12 +238,12 @@ https://castro.fm/episode/zBqehA,Turn the Lens,castro.fm,report,Four camps disag
 https://exa.ai/library/podcast/gx8kn76j3y2/episode/mhwc7lgwykl,TITV,exa.ai,report,Four camps disagree about training but converge on one thing: sim for evaluation,3
 https://ceointerviews.ai/interview/3445981/,keynote,ceointerviews.ai,report,Four camps disagree about training but converge on one thing: sim for evaluation,2
 https://www.techbriefs.com/component/content/article/55435-from-simulation-to-shop-floor-bridging-the-sim-to-real-gap-for-humanoid-robots,Tech Briefs,techbriefs.com,report,Four camps disagree about training but converge on one thing: sim for evaluation,3
-https://medium.com/toyotaresearch/statistical-thinking-for-robot-policy-evaluation-from-rigorous-a-b-testing-to-effective-0ae886fbd68d,TRI STEP,medium.com,report,Four camps disagree about training but converge on one thing: sim for evaluation,2
-https://thehumanoidhub.com/articles/ted-xiao-post-agi-verification,Humanoid Hub,thehumanoidhub.com,report,Four camps disagree about training but converge on one thing: sim for evaluation,2
-https://itcanthink.substack.com/p/robotics-evaluation-is-changing-fast,Paxton,itcanthink.substack.com,report,Four camps disagree about training but converge on one thing: sim for evaluation,4
+https://medium.com/toyotaresearch/statistical-thinking-for-robot-policy-evaluation-from-rigorous-a-b-testing-to-effective-0ae886fbd68d,TRI STEP,medium.com,report,Four camps disagree about training but converge on one thing: sim for evaluation,3
+https://thehumanoidhub.com/articles/ted-xiao-post-agi-verification,Humanoid Hub,thehumanoidhub.com,report,Four camps disagree about training but converge on one thing: sim for evaluation,3
+https://itcanthink.substack.com/p/robotics-evaluation-is-changing-fast,Paxton,itcanthink.substack.com,report,Four camps disagree about training but converge on one thing: sim for evaluation,6
 https://www.wing.vc/content/the-simulation-stack-in-robotics,Wing,wing.vc,report,Four camps disagree about training but converge on one thing: sim for evaluation,2
 https://newsletter.angularventures.com/p/after-inference,Angular,newsletter.angularventures.com,report,Four camps disagree about training but converge on one thing: sim for evaluation,2
-https://www.agilityrobotics.com/content/agilitys-humanoid-deployment-process,Agility,agilityrobotics.com,report,Four camps disagree about training but converge on one thing: sim for evaluation,2
+https://www.agilityrobotics.com/content/agilitys-humanoid-deployment-process,Agility,agilityrobotics.com,report,Four camps disagree about training but converge on one thing: sim for evaluation,3
 https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/,NVIDIA,investor.nvidia.com,report,"Companies (funding, size, customers, latest news)",3
 https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/,NVIDIA,blogs.nvidia.com,report,"Companies (funding, size, customers, latest news)",6
 https://dealroom.co/news/135539-lightwheel-raises-1-billion-yuan-strategic-round-for-physical-ai-infrast/,Dealroom,dealroom.co,report,"Companies (funding, size, customers, latest news)",4
@@ -253,7 +253,7 @@ https://www.businesswire.com/news/home/20260114335623/en/Skild-AI-Raises-%241.4B
 https://finance.yahoo.com/technology/ai/articles/physical-intelligence-talks-raise-1b-202852726.html,Yahoo/Bloomberg,finance.yahoo.com,report,"Companies (funding, size, customers, latest news)",3
 https://www.intelligentcio.com/north-america/2026/11/18/genesis-ai-raises-us500m-at-us3-5b-valuation-to-scale-general-purpose-robots/,Intelligent CIO,intelligentcio.com,report,"Companies (funding, size, customers, latest news)",3
 https://www.businessinsider.com/robotics-startup-fieldai-raises-at-10b-valuation-in-new-round-2026-10,Business Insider,businessinsider.com,report,"Companies (funding, size, customers, latest news)",3
-https://www.waldenrobotics.com/news/walden-robotics-launches-from-stealth,Walden,waldenrobotics.com,report,"Companies (funding, size, customers, latest news)",3
+https://www.waldenrobotics.com/news/walden-robotics-launches-from-stealth,Walden,waldenrobotics.com,report,"Companies (funding, size, customers, latest news)",4
 https://neolabs.gtmascode.dev/funding/,NeoLabs,neolabs.gtmascode.dev,report,"Companies (funding, size, customers, latest news)",6
 https://odyssey.systems/our-series-b,Odyssey,odyssey.systems,report,"Companies (funding, size, customers, latest news)",3
 https://exa.ai/library/organization/wyvnn2xvnkp/financials,Exa,exa.ai,report,"Companies (funding, size, customers, latest news)",3
@@ -263,11 +263,11 @@ https://scale.com/blog/scales-next-era-building-for-2026,Scale,scale.com,report,
 https://investor.3ds.com/news-releases/news-release-details/dassault-systemes-strong-q3-performance-improved-fy26-objectives/,Dassault,investor.3ds.com,report,"Companies (funding, size, customers, latest news)",3
 https://huggingface.co/blog/nvidia/generalist-robotpolicy-eval-isaaclab-arena-lerobot,HF,huggingface.co,report,Open-source projects and labs,3
 https://huggingface.co/docs/lerobot/main/en/robocolosseum,LeRobot,huggingface.co,report,Open-source projects and labs,2
-https://www.intrinsic.ai/blog/posts/intrinsic-joins-google-to-accelerate-physical-ai,Intrinsic,intrinsic.ai,report,Open-source projects and labs,2
-https://robochallenge.ai/2025%20RoboChallenge%20Annual%20Report.pdf,report,robochallenge.ai,report,Open-source projects and labs,3
-https://robo-arena.github.io/,RoboArena,robo-arena.github.io,report,Open-source projects and labs,2
+https://www.intrinsic.ai/blog/posts/intrinsic-joins-google-to-accelerate-physical-ai,Intrinsic,intrinsic.ai,report,Open-source projects and labs,3
+https://robochallenge.ai/2025%20RoboChallenge%20Annual%20Report.pdf,report,robochallenge.ai,report,Open-source projects and labs,4
+https://robo-arena.github.io/,RoboArena,robo-arena.github.io,report,Open-source projects and labs,4
 https://machinedawn.ai/signal/pieter-abbeels-team-at-amazon-far-shows-real2sim2real-pipeline-for-c0d7346f-875c-46cc-927e-f0690c2d69da,Machine Dawn,machinedawn.ai,report,Open-source projects and labs,2
-https://eclipse.capital/blog/general-purpose-robotics-is-a-systems-problem,Eclipse,eclipse.capital,report,Active investors,4
+https://eclipse.capital/blog/general-purpose-robotics-is-a-systems-problem,Eclipse,eclipse.capital,report,Active investors,9
 https://www.luxcapital.com/news/lux-q2-2025-report,Lux,luxcapital.com,report,Active investors,2
 https://www.techinasia.com/visual-story/mapping-southeast-asias-physical-ai-startup-ecosystem,Tech in Asia,techinasia.com,report,Active investors,3
 https://robotransports.com/integration/amr-site-acceptance-testing/,RoboTransports,robotransports.com,report,"Ranking: sell readiness evidence to deployers first, and correlation evidence to labs second",2
@@ -412,24 +412,24 @@ https://arxiv.org/abs/2510.10125,arXiv:2510.10125,arxiv.org,notes/papers,(b) Wor
 https://arxiv.org/html/2512.04797v1,"SIMA 2, arXiv:2512.04797",arxiv.org,notes/papers,(b) World models / generative simulation for robotics,1
 https://arxiv.org/abs/2510.07092,arXiv:2510.07092,arxiv.org,notes/papers,(b) World models / generative simulation for robotics,1
 https://arxiv.org/abs/2301.04195,arXiv:2301.04195,arxiv.org,notes/papers,(c) Simulation frameworks and benchmarks,1
-https://arxiv.org/abs/2410.00425,arXiv:2410.00425,arxiv.org,notes/papers,(c) Simulation frameworks and benchmarks,1
+https://arxiv.org/abs/2410.00425,arXiv:2410.00425,arxiv.org,notes/papers,(c) Simulation frameworks and benchmarks,8
 https://arxiv.org/abs/2406.02523,arXiv:2406.02523,arxiv.org,notes/papers,(c) Simulation frameworks and benchmarks,1
 https://arxiv.org/abs/2505.01458,survey arXiv:2505.01458,arxiv.org,notes/papers,(c) Simulation frameworks and benchmarks,1
 https://research.ibm.com/publications/genesis-a-generative-and-universal-physics-engine-for-robotics,IBM,research.ibm.com,notes/papers,(c) Simulation frameworks and benchmarks,1
 https://arxiv.org/abs/2510.15352,arXiv:2510.15352,arxiv.org,notes/papers,(e) Real-to-sim (Gaussian splatting / NeRF / digital twins),1
 https://arxiv.org/abs/1808.00177,arXiv:1808.00177,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),1
-https://arxiv.org/abs/2109.11978,arXiv:2109.11978,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),1
+https://arxiv.org/abs/2109.11978,arXiv:2109.11978,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),3
 https://arxiv.org/abs/2412.14803,arXiv:2412.14803,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),1
 https://arxiv.org/abs/2406.08858,arXiv:2406.08858,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),1
 https://arxiv.org/abs/2406.10454,arXiv:2406.10454,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),1
 https://arxiv.org/abs/2502.20396,arXiv:2502.20396,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),1
 https://arxiv.org/abs/2504.18904,arXiv:2504.18904,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),1
 https://arxiv.org/abs/2410.18907,arXiv:2410.18907,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),1
-https://arxiv.org/abs/2506.18088,arXiv:2506.18088,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),1
+https://arxiv.org/abs/2506.18088,arXiv:2506.18088,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),2
 https://arxiv.org/abs/2508.05635,arXiv:2508.05635,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),1
 https://arxiv.org/abs/2504.03597,arXiv:2504.03597,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),1
-https://arxiv.org/abs/2411.11839,arXiv:2411.11839,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),1
-https://arxiv.org/abs/2505.19017,arXiv:2505.19017,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),1
+https://arxiv.org/abs/2411.11839,arXiv:2411.11839,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),3
+https://arxiv.org/abs/2505.19017,arXiv:2505.19017,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),2
 https://arxiv.org/abs/2511.04665,arXiv:2511.04665,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),1
 https://arxiv.org/abs/2603.18532,arXiv:2603.18532,arxiv.org,notes/papers,Verified alternates (ranked roughly by importance),1
 https://api.openalex.org/works?filter=doi:10.48550/arxiv.2503.14734|10.48550/arxiv.2501.03575|10.48550/arxiv.2405.05941,OpenAlex batch query,api.openalex.org,notes/papers,Cited Findings,1
@@ -478,7 +478,7 @@ https://www.techtimes.com/articles/330520/20261112/applied-intuition-valuation-c
 https://sacra.com/research/applied-intuition-at-830m-year/,"Sacra, May 4, 2026",sacra.com,notes/platform-and-industrial-vendors,"Applied Intuition (AV sim → ""physical AI"", defense)",6
 https://www.foretellix.com/foretellix-foretify-physical-ai-toolchain-integrates-with-nvidia-drive-av/,Foretellix PR,foretellix.com,notes/platform-and-industrial-vendors,Foretellix,1
 https://www.mr6.foundation/found/foretellix-chip-testing-for-driverless-cars,"Mr. 6 Foundation, Nov 13, 2026",mr6.foundation,notes/platform-and-industrial-vendors,Foretellix,4
-https://paralleldomain.com/resources/parallel-domain-raises-30-million-series-b-to-super-train-ai,Parallel Domain,paralleldomain.com,notes/platform-and-industrial-vendors,Parallel Domain,3
+https://paralleldomain.com/resources/parallel-domain-raises-30-million-series-b-to-super-train-ai,Parallel Domain,paralleldomain.com,notes/platform-and-industrial-vendors,Parallel Domain,5
 https://app.dealroom.co/companies/duality,Dealroom,app.dealroom.co,notes/platform-and-industrial-vendors,Duality AI (Duality Robotics; Falcon),2
 https://pitchbook.com/profiles/company/303050-08,PitchBook,pitchbook.com,notes/platform-and-industrial-vendors,Duality AI (Duality Robotics; Falcon),3
 https://techcrunch.com/2024/10/30/bifrost-ai-raises-8m-for-its-3d-and-ai-data-generation-platform/,TechCrunch,techcrunch.com,notes/platform-and-industrial-vendors,Bifrost AI,3
@@ -664,7 +664,7 @@ https://whichvm.com/gpu,WhichVM,whichvm.com,notes/unit-economics-market-size,Cit
 https://www.siemens.com/en-gb/products/tecnomatix/offerings/plant-simulation-x-standard/,Plant Sim X Standard,siemens.com,notes/unit-economics-market-size,Cited Findings,1
 https://plant-simulation.de/produktueberblick/lizenzarten/kommerzielle-lizenzen/,plant-simulation.de,plant-simulation.de,notes/unit-economics-market-size,Cited Findings,1
 https://www.visualcomponents.com/blog/how-to-evaluate-brand-agnostic-olp-software-in-2026/,VC OLP blog,visualcomponents.com,notes/unit-economics-market-size,Cited Findings,1
-https://robodk.com/buy,RoboDK buy,robodk.com,notes/unit-economics-market-size,Cited Findings,1
+https://robodk.com/buy,RoboDK buy,robodk.com,notes/unit-economics-market-size,Cited Findings,2
 https://www.techforindustryshow.com/en/articles/a42eb997-187f-4319-956e-81e7b201b0a9/robot-simulation-software-offline-programming-industrial-solutions-compared-and-free-options,Tech for Industry Show,techforindustryshow.com,notes/unit-economics-market-size,Cited Findings,2
 https://www.guideflow.com/blog/robotic-simulation-software,Guideflow (Oct 2026),guideflow.com,notes/unit-economics-market-size,Cited Findings,2
 https://robotsoftwareatlas.com/offline-robot-programming-software/,Robot Software Atlas,robotsoftwareatlas.com,notes/unit-economics-market-size,Cited Findings,1
@@ -701,3 +701,117 @@ https://www.sec.gov/Archives/edgar/data/1031308/000103130826000007/bsy-20251231.
 https://www.mordorintelligence.com/industry-reports/asia-pacific-warehouse-automation-market,Mordor APAC,mordorintelligence.com,notes/unit-economics-market-size,Cited Findings,1
 https://www.humanoidmegahub.com/reports/funding?period=all,HumanoidMegaHub funding,humanoidmegahub.com,notes/unit-economics-market-size,Cited Findings,1
 https://www.humanoidmegahub.com/reports/countries,HumanoidMegaHub countries,humanoidmegahub.com,notes/unit-economics-market-size,Cited Findings,1
+https://arxiv.org/abs/2610.28432,Industrial navigation study,arxiv.org,docs/report/deployment-decision.md,Market and technical diligence | 8 December 2026,8
+https://www.withplayground.ai/research/sim-to-real-gap,"Playground analysis, Nov 2026",withplayground.ai,docs/report/deployment-decision.md,Market and technical diligence | 8 December 2026,6
+https://www.idealworks.com/en/automation-infrastructure/iw-sim,Idealworks,idealworks.com,docs/report/deployment-decision.md,Market and technical diligence | 8 December 2026,9
+https://www.inorbit.ai/press/inorbit-robops-sim,InOrbit †,inorbit.ai,docs/report/deployment-decision.md,Market and technical diligence | 8 December 2026,7
+https://www.bifrost.ai/,Bifrost,bifrost.ai,docs/report/deployment-decision.md,Market and technical diligence | 8 December 2026,8
+https://robocurve.org/blog/seed-raise/,"Robocurve, Sep 2026",robocurve.org,docs/report/deployment-decision.md,Market and technical diligence | 8 December 2026,6
+https://docs.nav2.org/jazzy/configuration_and_development/first_time_robot_setup_guide/gazebo/,Nav2 / Gazebo,docs.nav2.org,docs/report/deployment-decision.md,1. Where simulation lives in the stack,5
+https://arxiv.org/abs/2611.06627,World simulation with external state,arxiv.org,docs/report/deployment-decision.md,1. Where simulation lives in the stack,4
+https://developer.nvidia.com/newton-physics,Newton,developer.nvidia.com,docs/report/deployment-decision.md,1. Where simulation lives in the stack,5
+https://developer.nvidia.com/blog/5-steps-to-create-simready-assets-for-robotics-with-frontier-ai-models,asset checks,developer.nvidia.com,docs/report/deployment-decision.md,1. Where simulation lives in the stack,4
+https://www.vda.de/en/press/press-releases/2026/260421_PM_VDA_5050_EN,"VDA, Apr 2026",vda.de,docs/report/deployment-decision.md,1. Where simulation lives in the stack,1
+https://arxiv.org/abs/2402.10329,UMI †,arxiv.org,docs/report/deployment-decision.md,1. Where simulation lives in the stack,3
+https://arxiv.org/abs/2602.15922,DreamZero,arxiv.org,docs/report/deployment-decision.md,1. Where simulation lives in the stack,2
+https://arxiv.org/abs/2604.09860,RoboLab,arxiv.org,docs/report/deployment-decision.md,1. Where simulation lives in the stack,5
+https://www.inorbit.ai/operations,InOrbit,inorbit.ai,docs/report/deployment-decision.md,1. Where simulation lives in the stack,5
+https://developer.nvidia.com/isaac/sim/,Isaac Sim,developer.nvidia.com,docs/report/deployment-decision.md,2. The competitive landscape,1
+https://docs.omniverse.nvidia.com/usd/latest/common/NVIDIA_Omniverse_License_Agreement.html,licensing,docs.omniverse.nvidia.com,docs/report/deployment-decision.md,2. The competitive landscape,2
+https://www.accenture.com/en/case-studies/technology/ai-robots-transforming-warehouses,KION case,accenture.com,docs/report/deployment-decision.md,2. The competitive landscape,2
+https://mujoco.readthedocs.io/en/latest/mjx.html,MuJoCo,mujoco.readthedocs.io,docs/report/deployment-decision.md,2. The competitive landscape,5
+https://gazebosim.org/libs/sim/,Gazebo,gazebosim.org,docs/report/deployment-decision.md,2. The competitive landscape,2
+https://drake.mit.edu/doxygen_cxx/group__hydroelastic__user__guide.html,Drake,drake.mit.edu,docs/report/deployment-decision.md,2. The competitive landscape,5
+https://genesis-world.readthedocs.io/en/latest/api_reference/engine/solvers/index.html,Genesis,genesis-world.readthedocs.io,docs/report/deployment-decision.md,2. The competitive landscape,3
+https://trekion.ai/products/synthetic-data-creation,Trekion,trekion.ai,docs/report/deployment-decision.md,2. The competitive landscape,5
+https://paralleldomain.com/,Parallel Domain,paralleldomain.com,docs/report/deployment-decision.md,2. The competitive landscape,2
+https://www.bifrost.ai/company/,Company page,bifrost.ai,docs/report/deployment-decision.md,2. The competitive landscape,2
+https://www.siemens.com/en-us/products/tecnomatix/process-simulate-software/,Siemens,siemens.com,docs/report/deployment-decision.md,2. The competitive landscape,3
+https://resources.sw.siemens.com/en-GB/case-study-tms-tecnomatix/,TMS case,resources.sw.siemens.com,docs/report/deployment-decision.md,2. The competitive landscape,2
+https://robodk.com/blog/automated-inspection/,NASA case †,robodk.com,docs/report/deployment-decision.md,2. The competitive landscape,2
+https://www.idealworks.com/en/blog/amrs-take-a-front-seat-in-logistics-automation,BMW case,idealworks.com,docs/report/deployment-decision.md,2. The competitive landscape,3
+https://deepmind.google/models/genie/,Genie 4,deepmind.google,docs/report/deployment-decision.md,2. The competitive landscape,2
+https://nvidianews.nvidia.com/news/nvidia-launches-cosmos-3-the-open-frontier-foundation-model-for-physical-ai,Cosmos 3,nvidianews.nvidia.com,docs/report/deployment-decision.md,2. The competitive landscape,2
+https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/,"Waymo, Feb 2026",waymo.com,docs/report/deployment-decision.md,2. The competitive landscape,4
+https://arxiv.org/abs/2602.08971,WorldArena,arxiv.org,docs/report/deployment-decision.md,2. The competitive landscape,5
+https://www.genesis.ai/news/press-release-gene-265,Genesis,genesis.ai,docs/report/deployment-decision.md,2. The competitive landscape,4
+https://robocurve.org/,Inspect Robots,robocurve.org,docs/report/deployment-decision.md,2. The competitive landscape,6
+https://robochallenge.ai/challenges,RoboChallenge,robochallenge.ai,docs/report/deployment-decision.md,2. The competitive landscape,3
+https://assets.omron.eu/downloads/latest/manual/en/md-series_platform_users_manual_en.pdf?v=2#page=73,OMRON manual,assets.omron.eu,docs/report/deployment-decision.md,2. Positioning matrix and the build decision,4
+https://www.appliedintuition.com/press-releases/stellantis-applied-intuition-vehicle-os-stla-brain,Stellantis,appliedintuition.com,docs/report/deployment-decision.md,2. Positioning matrix and the build decision,4
+https://www.foretellix.com/news-and-events/,Foretellix,foretellix.com,docs/report/deployment-decision.md,2. Positioning matrix and the build decision,4
+https://forums.developer.nvidia.com/t/isaac-sim-6-2-general-availability/386512,"6.2 release, Oct 2026",forums.developer.nvidia.com,docs/report/deployment-decision.md,3. Choosing a simulator for the decision,3
+https://docs.isaacsim.omniverse.nvidia.com/latest/sensors/isaacsim_sensors_rtx.html,RTX sensors,docs.isaacsim.omniverse.nvidia.com,docs/report/deployment-decision.md,3. Choosing a simulator for the decision,2
+https://mujoco.readthedocs.io/en/3.4.0/mjwarp/index.html,MJWarp,mujoco.readthedocs.io,docs/report/deployment-decision.md,3. Choosing a simulator for the decision,1
+https://genesis-world.readthedocs.io/en/latest/user_guide/physics/coupling/index.html,coupling,genesis-world.readthedocs.io,docs/report/deployment-decision.md,3. Choosing a simulator for the decision,2
+https://gazebosim.org/docs/latest/ros_installation/,Gazebo / ROS,gazebosim.org,docs/report/deployment-decision.md,3. Choosing a simulator for the decision,2
+https://pypi.org/project/pybullet/,PyBullet,pypi.org,docs/report/deployment-decision.md,3. Choosing a simulator for the decision,1
+https://www.siemens.com/en-us/products/tecnomatix/,Siemens Tecnomatix,siemens.com,docs/report/deployment-decision.md,3. Choosing a simulator for the decision,1
+https://www.nist.gov/el/intelligent-systems-division-73500/mobile-robotics-systems-research-and-standard-test-methods,NIST mobile robotics,nist.gov,docs/report/deployment-decision.md,"3. Fidelity, assets and transfer",1
+https://openusd.org/release/intro.html,OpenUSD,openusd.org,docs/report/deployment-decision.md,"3. Fidelity, assets and transfer",1
+https://forums.developer.nvidia.com/t/isaac-sim-6-1-general-availability/383280,Isaac conversion,forums.developer.nvidia.com,docs/report/deployment-decision.md,"3. Fidelity, assets and transfer",1
+https://arxiv.org/abs/2003.08934,NeRF †,arxiv.org,docs/report/deployment-decision.md,"3. Fidelity, assets and transfer",1
+https://doi.org/10.1145/3592433,3DGS †,doi.org,docs/report/deployment-decision.md,"3. Fidelity, assets and transfer",1
+https://arxiv.org/abs/2611.41005,TwinScaler,arxiv.org,docs/report/deployment-decision.md,"3. Fidelity, assets and transfer",5
+https://drake.mit.edu/doxygen_cxx/group__friction__model.html,Drake friction,drake.mit.edu,docs/report/deployment-decision.md,"3. Fidelity, assets and transfer",1
+https://arxiv.org/abs/2609.26292,RoboTwin-Phys,arxiv.org,docs/report/deployment-decision.md,"3. Fidelity, assets and transfer",4
+https://arxiv.org/abs/2602.11337,MolmoSpaces,arxiv.org,docs/report/deployment-decision.md,"3. Fidelity, assets and transfer",7
+https://www.marketresearch.com/GlobalInfoResearch-v4117/Global-Robotic-Simulation-Software-Company-46032946/,"Report summary, 2026",marketresearch.com,docs/report/deployment-decision.md,4. Market size and the reachable wedge,2
+https://www.thebusinessresearchcompany.com/report/robot-simulation-software-market-report,"Report summary, 2026",thebusinessresearchcompany.com,docs/report/deployment-decision.md,4. Market size and the reachable wedge,2
+https://ifr.org/ifr-press-releases/news/global-sales-of-professional-service-robots-surge-24-percent,"IFR service robots, Sep 2026",ifr.org,docs/report/deployment-decision.md,4. Market size and the reachable wedge,2
+https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf?facet=app&mode=dark#page=4,"IFR industrial robots, Sep 2026",ifr.org,docs/report/deployment-decision.md,4. Market size and the reachable wedge,1
+https://arxiv.org/abs/2403.12945,DROID †,arxiv.org,docs/report/deployment-decision.md,4. What a simulation hour buys,5
+https://actiscale.ai/data/pricing/,ActiScale price sheet,actiscale.ai,docs/report/deployment-decision.md,4. What a simulation hour buys,2
+https://www.runpod.io/gpu-models/l40s,Runpod,runpod.io,docs/report/deployment-decision.md,4. What a simulation hour buys,4
+https://docs.isaacsim.omniverse.nvidia.com/latest/installation/requirements.html,Isaac requirements,docs.isaacsim.omniverse.nvidia.com,docs/report/deployment-decision.md,4. What a simulation hour buys,1
+https://telemanual.com/pricing,Telemanual,telemanual.com,docs/report/deployment-decision.md,4. What a simulation hour buys,2
+https://www.bls.gov/OOH/architecture-and-engineering/industrial-engineers.htm,BLS † wage period,bls.gov,docs/report/deployment-decision.md,"4. Delivery, margins and willingness to pay",2
+https://trekion.ai/about,Trekion calibration workflow,trekion.ai,docs/report/deployment-decision.md,"4. Delivery, margins and willingness to pay",5
+https://arxiv.org/abs/2602.12628,"Shi et al., 2026",arxiv.org,docs/report/deployment-decision.md,"5. Which approaches work, and where they break",1
+https://arxiv.org/abs/2612.04911,"arXiv 2612.04911, Dec 2026",arxiv.org,docs/report/deployment-decision.md,Real-to-sim reconstruction and physical identification,1
+https://arxiv.org/abs/2410.07408,"arXiv 2410.07408, Oct 2024 †",arxiv.org,docs/report/deployment-decision.md,Real-to-sim reconstruction and physical identification,1
+https://arxiv.org/abs/2603.04356,"arXiv 2603.04356, Mar 2026",arxiv.org,docs/report/deployment-decision.md,Benchmarks for simulation at scale,1
+https://arxiv.org/abs/2402.15391,"arXiv 2402.15391, Feb 2024 †",arxiv.org,docs/report/deployment-decision.md,World models and functional evaluation,1
+https://people.eecs.berkeley.edu/~svlevine/,Lab profile,people.eecs.berkeley.edu,docs/report/deployment-decision.md,7. Whose arguments shape the market,1
+https://lexfridman.com/?p=4309,Lex Fridman interview †,lexfridman.com,docs/report/deployment-decision.md,7. Whose arguments shape the market,2
+https://archive.computerhistory.org/resources/access/text/2023/08/102792870-05-01-acc.pdf#page=12,Computer History Museum oral history †,archive.computerhistory.org,docs/report/deployment-decision.md,7. Whose arguments shape the market,2
+https://research.nvidia.com/labs/srl/projects/robolab/,"NVIDIA project, 2026",research.nvidia.com,docs/report/deployment-decision.md,7. Whose arguments shape the market,1
+https://www.inorbit.ai/press/series-a-investment,"Founder statement, Sep 2025 †",inorbit.ai,docs/report/deployment-decision.md,7. Whose arguments shape the market,4
+https://www.appliedintuition.com/api/download?filename=Company+Overview+%5BPress+Kit%5D.pdf&url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fa86leg7v%2Fproduction%2Fc193a9cb06c9856a93e905a907912803ee4c35ba.pdf#page=1,Company overview,appliedintuition.com,docs/report/deployment-decision.md,7. Whose arguments shape the market,2
+https://eclipse.capital/team/seth-winterroth,Investor profile,eclipse.capital,docs/report/deployment-decision.md,7. Whose arguments shape the market,2
+https://app.dealroom.co/companies/robocurve,directory,app.dealroom.co,docs/report/deployment-decision.md,"8. Company, lab and project diligence",1
+https://www.vcaonline.com/news/2024103106/bifrost-raises-8m-to-accelerate-ai-s-ability-to-solve-problems-in-the-physical-world/,Round †,vcaonline.com,docs/report/deployment-decision.md,"8. Company, lab and project diligence",1
+https://jobs.techstars.com/companies/bifrost,Techstars,jobs.techstars.com,docs/report/deployment-decision.md,"8. Company, lab and project diligence",1
+https://www.startupsg.gov.sg/profiles/17678,Startup SG,startupsg.gov.sg,docs/report/deployment-decision.md,"8. Company, lab and project diligence",1
+https://www.linkedin.com/company/trekion,Company listing,linkedin.com,docs/report/deployment-decision.md,"8. Company, lab and project diligence",1
+https://www.idealworks.com/en/history,History,idealworks.com,docs/report/deployment-decision.md,"8. Company, lab and project diligence",1
+https://www.linkedin.com/company/idealworks-gmbh/,listing,linkedin.com,docs/report/deployment-decision.md,"8. Company, lab and project diligence",1
+https://www.linkedin.com/company/inorbitai/,listing,linkedin.com,docs/report/deployment-decision.md,"8. Company, lab and project diligence",1
+https://www.inorbit.ai/blog/robops-to-sim,Integration announcement †,inorbit.ai,docs/report/deployment-decision.md,"8. Company, lab and project diligence",1
+https://jobs.toyota.ventures/companies/parallel-domain,size,jobs.toyota.ventures,docs/report/deployment-decision.md,"8. Company, lab and project diligence",1
+https://paralleldomain.com/resources/parallel-domain-welcomes-zack-novak-as-ceo,CEO and shift,paralleldomain.com,docs/report/deployment-decision.md,"8. Company, lab and project diligence",1
+https://www.appliedintuition.com/press-releases/series-f,Round †,appliedintuition.com,docs/report/deployment-decision.md,"8. Company, lab and project diligence",2
+https://www.linkedin.com/company/applied-intuition-inc/,profiles,linkedin.com,docs/report/deployment-decision.md,"8. Company, lab and project diligence",1
+https://bloomberg.com/news/articles/2026-11-11/applied-intuition-in-talks-to-raise-1-5-billion-at-30-billion-value,reported talks,bloomberg.com,docs/report/deployment-decision.md,"8. Company, lab and project diligence",1
+https://www.foretellix.com/foretellix-raises-43-million-in-series-c-first-closing/,investors †,foretellix.com,docs/report/deployment-decision.md,"8. Company, lab and project diligence",1
+https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html,Round,prnewswire.com,docs/report/deployment-decision.md,"8. Platforms, labs, investor signals",2
+https://pitchbook.com/profiles/company/752588-38,headcount,pitchbook.com,docs/report/deployment-decision.md,"8. Platforms, labs, investor signals",1
+https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/,Genie 4,blog.google,docs/report/deployment-decision.md,"8. Platforms, labs, investor signals",1
+https://www.figure.ai/news/f-03-at-bmw,Figure at BMW,figure.ai,docs/report/deployment-decision.md,"8. Platforms, labs, investor signals",1
+https://www.intrinsic.ai/flowstate,Flowstate,intrinsic.ai,docs/report/deployment-decision.md,"8. Platforms, labs, investor signals",1
+https://robochallenge.ai/2025%20RoboChallenge%20Annual%20Report.pdf#page=2,Annual report † committee event,robochallenge.ai,docs/report/deployment-decision.md,"8. Platforms, labs, investor signals",1
+https://docs.rerun.io/dev/index.html,Rerun,docs.rerun.io,docs/report/deployment-decision.md,"8. Platforms, labs, investor signals",1
+https://docs.formant.io/docs/fleet-observability,Formant,docs.formant.io,docs/report/deployment-decision.md,"8. Platforms, labs, investor signals",1
+https://docs.formant.io/docs/getting-started-teleoperation,teleop,docs.formant.io,docs/report/deployment-decision.md,"8. Platforms, labs, investor signals",1
+https://www.basisset.com/insights/the-age-of-robots,Basis Set,basisset.com,docs/report/deployment-decision.md,"8. Platforms, labs, investor signals",1
+https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/exacbici.htm,NIST exact binomial,itl.nist.gov,docs/report/deployment-decision.md,9. A 30-day test with a go / hold decision,1
+https://www.iso.org/standard/83545.html,ISO 3691-4:2023 †,iso.org,docs/report/deployment-decision.md,9. A 30-day test with a go / hold decision,1
+https://www.omron-ap.com/system-integrator-partner/,Partner program,omron-ap.com,docs/report/deployment-decision.md,Ten people or companies worth interviewing,1
+https://charbelabihana.com/portfolio/,researcher profile,charbelabihana.com,docs/report/deployment-decision.md,Ten people or companies worth interviewing,1
+https://trekion.ai/products/eval,evaluation workflow,trekion.ai,docs/gtm/01-trekion-gtm-brief.md,Trekion GTM brief: what the market research means for a founding GTM hire,3
+https://trekion.ai/,trekion.ai,trekion.ai,docs/gtm/01-trekion-gtm-brief.md,How Trekion's public product maps to the gaps found,1
+https://linkedin.com/company/trekion,LinkedIn,linkedin.com,docs/gtm/01-trekion-gtm-brief.md,How Trekion's public product maps to the gaps found,2
+https://www.crunchbase.com/organization/trekion,Crunchbase,crunchbase.com,docs/gtm/01-trekion-gtm-brief.md,How Trekion's public product maps to the gaps found,1
+https://trekion.ai/products/environment-creation,Environment creation,trekion.ai,docs/gtm/05-first-pilot.md,What can we show on a first call?,1
+https://trekion.ai/products/simready-assets,SimReady assets,trekion.ai,docs/gtm/05-first-pilot.md,What can we show on a first call?,1
+https://trekion.ai/blog/sim-benchmark-audit,Trekion benchmark audit,trekion.ai,docs/gtm/05-first-pilot.md,What can we show on a first call?,1

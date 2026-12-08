@@ -7,8 +7,8 @@ Usage:  python3 scripts/build_data.py
   becomes a CSV in data/tables/, named after the nearest heading above it.
   Links inside cells are flattened to their text, and their URLs are moved
   to a `source_urls` column.
-- Every link in the report and in research-notes/ is collected, deduplicated
-  by URL, and written to references/sources.csv and references/bibliography.md,
+- External Markdown links in the reports, notes and GTM briefs are deduplicated
+  by URL and written to references/sources.csv and references/bibliography.md,
   grouped by where it was first cited.
 
 Standard library only.
@@ -110,9 +110,11 @@ def extract_tables() -> list[Path]:
 
 def collect_links() -> OrderedDict:
     refs: OrderedDict[str, dict] = OrderedDict()
-    files = [REPORT] + sorted(NOTES.glob("*.md"))
-    for f in files:
-        where = "report" if f == REPORT else f"notes/{f.stem}"
+    files = [(REPORT, "report")]
+    files.extend((f, f"notes/{f.stem}") for f in sorted(NOTES.glob("*.md")))
+    files.extend((f, str(f.relative_to(ROOT))) for f in sorted(REPORT.parent.glob("*.md")) if f != REPORT)
+    files.extend((f, str(f.relative_to(ROOT))) for f in sorted((ROOT / "docs" / "gtm").glob("*.md")))
+    for f, where in files:
         section = ""
         for line in f.read_text(encoding="utf-8").splitlines():
             m = HEADING.match(line)
