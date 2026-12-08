@@ -1,0 +1,11 @@
+#,Who,Why,source_urls
+1,Dyna Robotics (Jason Ma or deployment lead),"Productised ""deployment is the eval""; knows the lab-to-site gap first-hand; potential design partner for product 3",
+2,Agility Robotics (Pras Velagapudi),First Halos adopter; recreates customer conditions in sim and on site; CE marking for Digit 5,
+3,"An eval lead at Apptronik, genki or Maven",Buyer persona for product 2; currently hiring to build what we would sell,
+4,TÜV SÜD (Physical AI Safety Suite team),What simulation evidence a certifier will accept; possible channel,
+5,SGS / CertX (NB 2948),"Already offers ""simulation, test bench and field validation"" and software change-impact analysis; route to EU Machinery Regulation buyers",
+6,Zurich HK or the former Allianz APAC CUO quoted in (Re)in Asia,"Whether evidence changes cover, price or limits for robot fleets in Asia",
+7,SESTO Robotics (Singapore),"SEA integrator that already lists fleet simulation, FAT/SAT and strict change control; tests SEA willingness to pay",
+8,Hai Robotics APAC (HaiQ simulation team),Vendor simulator used at the Maersk Singapore site; tests software-in-the-loop access and partner versus competitor dynamics,
+9,Ambi Robotics / Ken Goldberg,Pushed a sim-rehearsed update to 30% of a production fleet; a contrarian view on sim for manipulation,
+10,Ted Xiao (Prometheus),Leading voice on evaluation as the bottleneck; a reality check on whether frontier labs would buy external evaluation,

@@ -1,0 +1,9 @@
+Engine,Late-2026 status,Best for,Conf.,source_urls
+Newton 1.x,GA; Isaac Lab 3.0 targets 1.6.1,"Contact-rich manipulation, cables, granular",H,
+Isaac Lab 3.0 / Isaac Sim 6.x,GA; Isaac Sim 6.2 Oct 2026,Industrial default; RL plus photoreal sensors,H,
+MuJoCo 4 / MJWarp / Playground,Active; mujoco.sysid for system ID (GitHub),"Locomotion, research, sim-to-real",H,https://github.com/google-deepmind/mujoco/discussions/3773
+Genesis,Active; custom Taichi backend,Fast articulated stepping,M,
+ManiSkill3 (PhysX),Mature,GPU visual manipulation,M,
+Drake,~Monthly releases,"Contact-rich planning, model-based design",H,
+Gazebo Jetty,LTS to 2031 per docs,ROS 2 / AMR software-in-the-loop,H,
+"PyBullet, Webots, Isaac Gym",Maintenance / stalled / superseded,Legacy,M,

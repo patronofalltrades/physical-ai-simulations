@@ -1,0 +1,37 @@
+theme,metric,value,as_of,label,confidence,source_url,gtm_use
+pricing,NVIDIA Omniverse licence for production use,Free since May 2026 (product page still lists $4500/GPU/yr: conflict),2026-07,Fact,H,https://docs.omniverse.nvidia.com/ov/latest/common/NVIDIA_Omniverse_License_Agreement.html,Never sell seats; price outcomes
+pricing,NVIDIA AI Enterprise list price,$4500 per GPU per year or ~$1 per GPU-hour on marketplaces,2026,Fact,H,https://docs.nvidia.com/ai-enterprise/planning-resource/licensing-guide/pricing/,Worst-case licence cost if hosting Isaac Sim as a service
+pricing,Bifrost Manifold hosted sim eval,$6 per GPU-hour,2026-08,Fact,H,https://docs.manifold.bifrost.ai/pricing,Commodity price floor for sim eval
+pricing,Siemens Process Simulate X,EUR 10096-21606 per user per year,2026,Fact,H,https://www.siemens.com/en-gb/products/tecnomatix/offerings/compare-process-simulate-x-software/,Industrial buyers already pay for simulation seats
+pricing,Visual Components Premium,EUR 13000 per year,2026,Fact,H,https://www.visualcomponents.com/blog/manufacturing-simulation-software-what-to-look-for-in-2026/,Industrial seat benchmark
+pricing,RoboDK Professional,$3995 perpetual + $1500/yr maintenance,2026,Fact,H,https://robodk.com/pricing,Low-end seat benchmark
+pricing,SimReady 3D assets,~$50-190 per object,2026,Fact,M,https://simready.com/,Assets are commoditised; not the headline
+pricing,Warehouse spatial digital twin (consultancy),$80k-200k + $3k-8k/month; 10-16 weeks,2026,Est,M,https://silentinfotech.com/blog/technology-solution-14/digital-twin-cost-771,Anchor for site-twin pricing
+pricing,Facility digital twin (plant scale),$500k-2M+; 15-20% of build per year to maintain,2026,Est,M,https://gradion.com/en/blog/digital-twin-manufacturing-cost-roi,Upper anchor for site-twin pricing
+compute,H100 on-demand price range,$2.00 (cheapest) to $12.29 (Azure) per GPU-hour,2026,Fact,M,https://datacentercensus.com/gpu-prices,Margins depend on reserved neocloud capacity
+compute,Locomotion policy training in Isaac Lab,~4 h on RTX 4090 (~$7-13),2025,Fact,H,https://developer.nvidia.com/blog/closing-the-sim-to-real-gap-training-spot-quadruped-locomotion-with-nvidia-isaac-lab/,Sim training of skills is cheap
+compute,World-model replication of RoboArena leaderboard,~100 H100-hours (~$220-690),2026-07,Fact,H,https://arxiv.org/html/2607.01060v4,Cost of a sim-based audit is low; value is in proof
+data,Managed teleop data (APAC),$15-30 single-arm; $40-80 bimanual; $80-150 humanoid per hour,2026,Est,M,https://www.dataxpower.com/blog/humanoid-robot-data-collection-cost,Data multiplication ROI
+data,US marketplace teleop list price,$450/hr VR arm; $1200/hr humanoid bimanual dexterous,2026,Fact,M,https://robottraining.jobs/research/robot-training-data-prices,Upper bound of real-data cost
+data,GR00T-Mimic synthetic trajectories,780000 trajectories (~6500 h of demos) in 11 h,2025,Fact,H,https://developer.nvidia.com/blog/building-a-synthetic-motion-generation-pipeline-for-humanoid-robot-learning/,Synthetic multiplication scale
+data,Real-data equivalent cost of 6500 demo hours,$0.2-0.4M (operator cost) to $2.9-7.8M (US list),2026,Est,M,report section 4 (calc),Sim vs real cost gap
+eval,Real-world eval of one OpenVLA policy,2500+ rollouts; 100+ human hours; 3 institutions,2025,Fact,H,https://arxiv.org/html/2503.24278v2,Pain of real-only evaluation
+eval,Confidence interval at 50 rollouts,20-30 percentage points,2025,Fact,H,https://toyotaresearchinstitute.github.io/lbm1/,Real evals are statistically underpowered
+eval,SIMPLER sim-real correlation,Pearson 0.92 (2024) to ~0.40 on 2026 VLAs,2026-06,Fact,H,https://arxiv.org/html/2606.10366v1,Generic benchmarks decay; continuous re-measurement wins
+eval,PolaRiS real-to-sim eval,r = 0.98 ranking; <20 min human effort; <1 h per scene,2026,Fact,H,https://doi.org/10.15607/rss.2026.xxii.062,Site-specific twins can predict rankings
+eval,Veo world-model evaluator,Pearson 0.86 ranking; underpredicts absolute success; 1600+ real evals,2025-12,Fact,H,https://arxiv.org/html/2512.10675,World models: good pre-screen; not a verdict
+eval,Dyna lab-to-site gap,~100% in-house vs 46% (Dyna-1) / 87% (Dyna-2) at unseen customer sites,2026-08,Fact,H,https://www.dyna.co/dyna-2,Core pain: lab results do not hold on site
+eval,Isaac Lab-Arena parallel eval speed-up,40x (0.76 h vs 34.9 h),2026,Fact,H,https://developer.nvidia.com/blog/simplify-generalist-robot-policy-evaluation-in-simulation-with-nvidia-isaac-lab-arena/,Free competitor capability
+deployment,Ferrero virtual commissioning,Go-live in 13 weeks vs 19 (~32% faster); ~95% of errors found early,2026,Fact,M,https://resources.sw.siemens.com/en-US/case-study-ferrero/,ROI proof for site twins
+market,Robotics simulation software market,$598M (QY) to $1.94B (TBRC incl. services) in 2025,2025,Est,M,https://www.qyresearch.com/reports/6128976/robotic-simulation-software,Market is hundreds of millions not billions
+market,Bottom-up physical-AI sim compute + tooling spend,$89M-868M per year (central $300-500M),2026,Est,L,report section 4 (calc),Sizing sanity check
+market,Third-party eval and readiness pool today,~$10-170M,2026,Est,L,report section 4 (calc),A market to create
+market,"""Physical AI"" market estimates",$0.89B (MnM) to $81.6B (GVR) in 2025 (92x apart),2025,Est,M,https://www.grandviewresearch.com/industry-analysis/physical-ai-market-report,Avoid quoting physical-AI TAMs
+market,Robotics and physical-AI VC through Q3 2026,$50.4B,2026-Q3,Fact,M,https://pitchbook.com/news/reports/q3-2026-robotics-physical-ai-report-welcome-to-wall-e-street,Buyers are well funded
+market,SEA warehouse automation market,~$0.81B (2025),2025,Est,M,https://www.mordorintelligence.com/industry-reports/south-east-asia-warehouse-automation-market,APAC operator segment size
+margins,Software gross margin comparables,PTC 84%; Ansys 89%; Unity 74%,2025,Fact,H,https://www.sec.gov/Archives/edgar/data/1810806/000181080626000011/unity-20251231.htm,Target margin if scene-building is automated
+sales,Industrial/AV enterprise sales cycle,6-18 months,2026,Est,M,https://sacra.com/c/applied-intuition/,Start with deployers for faster cycles
+competition,Applied Intuition 2025 revenue,~$474M; talks at ~$30B valuation (Nov 2026),2026-11,Fact,M,https://finance.yahoo.com/technology/ai/articles/applied-intuition-talks-raise-1-173653699.html,Scale entrant via Dana
+competition,Antioch funding,$32M Series A; $40.5M total,2026-09,Fact,H,https://antioch.com/blog/series-a,Closest positioning overlap
+competition,Lightwheel Q1 2026 orders,~$100M (English PR) vs CNY 550M (~$76M) (Chinese sources): unreconciled,2026,Fact,M,https://dclawai.com/en/reports/lightwheel-physics-ai-2026/,Largest sim/data/eval competitor
+regulation,EU Machinery Regulation application date,20 Jan 2027 (ML safety functions in Annex I),2026,Fact,H,https://eur-lex.europa.eu/eli/reg/2023/1230/2026-07-27/eng,Dated demand for test evidence

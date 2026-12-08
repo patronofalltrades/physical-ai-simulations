@@ -1,0 +1,8 @@
+Rank,Product,Pain,WTP evidence,Competition,Founder fit,Time to revenue,source_urls
+1,Fleet change re-validation and acceptance evidence (AMR and mobile robots),High,Medium,Low,High,3–6 months,
+2,Sim-to-real correlation audit and release gate (labs),High,High,High,Medium,2–4 months,
+3,Site acceptance and drift monitoring for learned manipulation,High,Medium,Low–Medium,Medium,6–9 months,
+4,Safety-case and simulation-credibility evidence packager,"Medium, rising (2027–28)",Low today,"Medium (Halos, TÜV)",Medium,6–12 months,
+5,Scan-to-sim site twins for integrators (service),Medium,Medium ($80k–200k twin projects),Medium–High,High,1–3 months,
+6,Independent real-robot eval lab in SEA,Medium,Low (free alternatives),Medium,Medium,"6+ months, capex",
+7,Scenario and asset marketplace,Low,"Low ($50–190 assets, free libraries)",High,Low,Fast but small,

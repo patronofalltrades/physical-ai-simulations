@@ -1,0 +1,5 @@
+Maturity,Capability,Evidence,source_urls
+Production-grade,Rigid-body locomotion and whole-body RL; facility layout and throughput sim; virtual commissioning,"Figure, Agility, BD, Unitree; Siemens, KION/Dematic",
+Early production,Tabletop rigid-manipulation eval via real-to-sim; multi-backend Newton/Isaac Lab 3.0,"PolaRiS, SimFoundry; Gemini Robotics evaluates >90% of episodes in MuJoCo",
+Research / early access,"Deformables, tactile, fluids in GPU RL; world models as evaluators; generative sim-ready assets","Veo eval, 1XWM, MiraBench caveats",
+Unsolved,Reliable absolute sim-to-real numbers for contact-rich deformable tasks; long-horizon action-faithful world models; facility-scale calibrated twins in hours,All sources above,

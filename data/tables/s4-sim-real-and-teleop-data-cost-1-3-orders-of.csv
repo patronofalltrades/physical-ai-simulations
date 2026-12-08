@@ -1,0 +1,7 @@
+Data type,Price per hour,Source,source_urls
+Raw egocentric video,~$15–40/hr (rate cards); $20 raw / $30 annotated,"NeuralChain; roboticsdatacompanies [Fact, M, aggregator]",https://neuralchainai.com/solutions/robot-data-collection-services-teleoperation-egocentric-capture/ https://roboticsdatacompanies.com/
+"Managed teleop, APAC",single-arm $15–30; bimanual $40–80; full humanoid $80–150,"DataX Power [Est, M, vendor]",https://www.dataxpower.com/blog/humanoid-robot-data-collection-cost
+All-in operator cost,$28–60 per teleop hour,"DexSet [Est, M]",https://dexset.ai/blogs/teleoperation-data-collection-robot-learning-complete-2026/
+US fully loaded benchmark,$118/hr,"Akmon Data [Fact, M]",https://www.akmondata.com/blog/teleoperation-data-collection-staffing
+US marketplace list,"$450/hr VR arm teleop; $1,200/hr humanoid bimanual dexterous","RobotTraining.jobs [Fact, M, aggregator]",https://robottraining.jobs/research/robot-training-data-prices
+Operator wages,PI $25/hr; Figure $32; 1X $28–46,"same source [Fact, M]",

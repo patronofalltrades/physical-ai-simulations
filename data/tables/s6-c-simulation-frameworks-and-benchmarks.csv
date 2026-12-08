@@ -1,0 +1,5 @@
+Paper,Authors,Venue / ID,Contribution,Why it matters commercially,source_urls
+MuJoCo: A physics engine for model-based control,"Todorov, Erez, Tassa",IROS 2012; doi:10.1109/IROS.2012.6386109 [>12mo],Contact-rich physics for control,"Free core of Google DeepMind and now Newton (9,329 citations)",https://doi.org/10.1109/IROS.2012.6386109
+Isaac Gym: High Performance GPU-Based Physics Simulation for Robot Learning,"Makoviychuk, Wawrzyniak, et al.",NeurIPS 2021 D&B (per common citation); arXiv:2108.10470 [>12mo],Physics and learning both on GPU,Started the GPU-parallel era that NVIDIA monetizes,https://arxiv.org/abs/2108.10470
+Isaac Lab: A GPU-Accelerated Simulation Framework for Multi-Modal Robot Learning,"NVIDIA: Mittal, Roth, et al.","Tech report Nov 2025; arXiv:2511.04831 [>12mo, just]","Successor to Isaac Gym with sensors, actuators, data pipelines",De facto industrial stack; its API is being copied (mjlab),https://arxiv.org/abs/2511.04831
+MuJoCo Playground,"Zakka, Tabanpour, et al.",RSS 2025; arXiv:2502.08844 [>12mo],pip install sim-to-real in minutes,Lowers the barrier for teams avoiding NVIDIA lock-in,https://arxiv.org/abs/2502.08844

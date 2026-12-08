@@ -1,0 +1,9 @@
+Project / lab,Role,Status / note,source_urls
+"Newton (Linux Foundation; NVIDIA, Google DeepMind, Disney; Lightwheel and TRI joined)",Physics engine,1.0 GA Mar 2026,
+MuJoCo / MJWarp / Playground (Google DeepMind),Physics,4.1 Dec 2026,
+"Isaac Lab / Isaac Lab-Arena (NVIDIA, Lightwheel)",Training and eval framework,3.0 GA; Arena integrated with LeRobot EnvHub (HF),https://huggingface.co/blog/nvidia/generalist-robotpolicy-eval-isaaclab-arena-lerobot
+Hugging Face LeRobot,"Eval tooling (lerobot-eval), RoboColosseum docs",Apache 2.0 (LeRobot),https://huggingface.co/docs/lerobot/main/en/robocolosseum
+Gazebo / Intrinsic Core (Google),ROS 2 sim and orchestration,Intrinsic joined Google Feb 2026 (Intrinsic),https://www.intrinsic.ai/blog/posts/intrinsic-joins-google-to-accelerate-physical-ai
+RoboChallenge (Dexmal + Hugging Face),Real-robot benchmark,"Demand ran 25–90% over planned capacity; users 58% China, 22% US, 10% Singapore (report)",https://robochallenge.ai/2025%20RoboChallenge%20Annual%20Report.pdf
+"RoboArena / AutoEval (Berkeley, Stanford et al.)",Academic real eval,Live through Dec 2026 (RoboArena),https://robo-arena.github.io/
+"TRI, NVIDIA GEAR, Amazon FAR, RAI Institute, Shanghai AI Lab",Research labs,Amazon FAR showed real2sim2real live at CoRL 2026 (Machine Dawn),https://machinedawn.ai/signal/pieter-abbeels-team-at-amazon-far-shows-real2sim2real-pipeline-for-c0d7346f-875c-46cc-927e-f0690c2d69da

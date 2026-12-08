@@ -1,0 +1,8 @@
+Workload,Compute,Cost at list prices (calc),Source,source_urls
+"Spot locomotion policy, Isaac Lab",~4 h on RTX 4090,$7.44 (AWS L40S proxy) – $13.44 (RTX PRO 6000),NVIDIA [>12mo],https://developer.nvidia.com/blog/closing-the-sim-to-real-gap-training-spot-quadruped-locomotion-with-nvidia-isaac-lab/
+Humanoid sim-to-real locomotion (FastSAC),15 min on RTX 4090,~$0.47,arXiv 2512.01996,https://arxiv.org/pdf/2512.01996
+GR00T N1 pretraining,"~50,000 H100-hours",$100k (cheapest) – $615k (Azure),arXiv 2503.14734 [>12mo],https://arxiv.org/html/2503.14734
+OpenVLA training,"~21,500 A100-hours",~$69k,Epoch AI [>12mo],https://github.com/epoch-research/robotic-manipulation-compute/blob/main/data/Robotics%20Models.csv
+π0.5 DROID fine-tune,~384 H100-hours,"~$1,763",openpi,https://github.com/Physical-Intelligence/openpi/blob/main/examples/droid/README_train.md
+Cosmos-Predict2 2B clip,~80 s on H100 PCIe,~$0.08 per clip; 14B ≈ $0.30,Cosmos perf guide,https://nvidia-cosmos.github.io/cosmos-predict2/documentations/performance.html
+World-model replication of the RoboArena leaderboard,~100 H100-hours,~$220–690 (calc at $2.20–6.88/hr),"RoboWorld, arXiv 2607.01060",https://arxiv.org/html/2607.01060v4

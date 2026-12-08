@@ -1,0 +1,4 @@
+Paper,Authors,Venue / ID,Contribution,Why it matters commercially,source_urls
+Reconciling Reality through Simulation: A Real-to-Sim-to-Real Approach for Robust Manipulation (RialTo),"Torne, Simeonov, et al.",RSS 2024; arXiv:2403.03949 [>12mo],Scan → twin → RL fine-tune → deploy,"Founding recipe for a ""twin per deployment site""",https://arxiv.org/abs/2403.03949
+SplatSim: Zero-Shot Sim2Real Transfer of RGB Manipulation Policies Using Gaussian Splatting,"Qureshi, Garg, et al.",ICRA 2025; arXiv:2409.10161 [>12mo],3DGS as the in-sim renderer,Closes the visual gap without hand-built assets,https://arxiv.org/abs/2409.10161
+Real2Render2Real: Scaling Robot Data Without Dynamics Simulation or Robot Hardware,"Yu, Fu, et al.",2025; arXiv:2505.09601 [>12mo],Phone scan plus one human video yields training data,Low-capex data wedge; also a real-to-sim eval building block,https://arxiv.org/abs/2505.09601

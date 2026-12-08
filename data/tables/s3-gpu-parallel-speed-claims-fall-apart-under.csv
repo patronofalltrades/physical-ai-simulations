@@ -1,0 +1,6 @@
+Simulator,Free-fall cubes (contact-heavy): FPS,Franka random actions: FPS,source_urls
+Genesis 0.3.11,2.23×10⁴,11.12×10⁶,
+Isaac Lab 2.2.1,47.19×10⁴,1.85×10⁶,
+MuJoCo Warp,16.60×10⁴,3.54×10⁶,
+MJX,0.53×10⁴,1.91×10⁶,
+ManiSkill 3.0.0b22,7.37×10⁴,0.149×10⁶,

@@ -1,0 +1,8 @@
+Boundary,What crosses it,Owner today,"Open for a startup? [Opinion, M]",source_urls
+Hardware ↔ on-robot compute,"inference, controllers","NVIDIA Jetson Thor (Atlas, many humanoids); arm OEMs integrating Jetson into controllers (NVIDIA)",No,https://nvidianews.nvidia.com/news/nvidia-and-global-robotics-leaders-take-physical-ai-to-the-real-world
+Middleware ↔ sim,"ROS 2 nodes, software-in-the-loop","Open source. One example: an Isaac Sim policy exported to ONNX, tested in Gazebo via ROS 2, then deployed zero-shot (arXiv 2501.02902). Intrinsic Core ships ""simulation services, powered by Gazebo"" (Intrinsic)",Low (a commons),https://arxiv.org/abs/2501.02902 https://www.intrinsic.ai/blog/posts/introducing-intrinsic-core
+Data → sim (real-to-sim),"scans, CAD, assets, calibration","NVIDIA NuRec (free), Lightwheel SimReady, PTC Onshape→Isaac, Parallax Worlds, World Labs",Medium: per-site labour persists,
+Sim → models,"synthetic trajectories, RL controllers",NVIDIA GR00T-Mimic/Dreams; in-house teams at labs,Low,
+Models → eval,"checkpoints, regression",In-house teams; Isaac Lab-Arena (free); Lightwheel RoboFinals; Bifrost Manifold,Medium: correlation evidence is unowned,
+Eval → deployment,"readiness, SAT, safety evidence",Applied Intuition Dana (AV-first); NVIDIA Halos; TÜV/SGS; vendor commissioning teams,High for learned manipulation and multi-vendor AMR sites,
+Deployment → sim,"failure replay, change re-validation",Nobody does this end to end; Dyna does it in-house,High,
