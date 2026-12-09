@@ -1747,7 +1747,7 @@
 
 <h1 id="physical-ai-simulation-market-intelligence-for-trekion-gtm">Physical AI simulation: market intelligence for Trekion GTM<a class="headerlink" href="#physical-ai-simulation-market-intelligence-for-trekion-gtm" title="Permanent link">&para;</a></h1>
 <p>Research base on the robotics simulation market (physics simulators, synthetic data, digital twins, sim-to-real, world models, and policy evaluation), organised for go-to-market work at <a href="https://trekion.ai/">Trekion</a>, a "failure intelligence for physical AI" company.</p>
-<p><strong>Website:</strong> https://patronofalltrades.github.io/physical-ai-simulations/</p>
+<p><strong>Dashboard:</strong> https://patronofalltrades.github.io/physical-ai-simulations/ · <strong>Research library:</strong> https://patronofalltrades.github.io/physical-ai-simulations/library/</p>
 <p><strong>As of December 8, 2026.</strong> Every number links to its source and carries a label: <strong>[Fact]</strong>, <strong>[Est]</strong> (estimate or calculation) or <strong>[Opinion]</strong>, with confidence <strong>H/M/L</strong>. Sources older than 12 months are tagged <strong>[&gt;12mo]</strong>.</p>
 <h2 id="the-headline">The headline<a class="headerlink" href="#the-headline" title="Permanent link">&para;</a></h2>
 <p><strong>Sell evidence, not simulation.</strong> NVIDIA made the simulator free (Omniverse for production since May 2026; Isaac Sim/Lab are Apache 2.0). What buyers still lack is proof that a robot policy will work on <em>their</em> floor, and re-proof every time the policy, robot or site changes:</p>
@@ -1767,6 +1767,14 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>An interactive overview: stack, sim-to-real evidence, market, players, papers, GTM</td>
+<td><a href="https://patronofalltrades.github.io/physical-ai-simulations/">Sim Atlas dashboard</a> (<a href="https://github.com/patronofalltrades/physical-ai-simulations/blob/main/dashboard/README.md"><code>dashboard/</code></a>)</td>
+</tr>
+<tr>
+<td>To explore the data in Python</td>
+<td><a href="https://github.com/patronofalltrades/physical-ai-simulations/blob/main/notebooks/sim_atlas.py">marimo notebook</a> (<a href="https://github.com/patronofalltrades/physical-ai-simulations/blob/main/notebooks/README.md"><code>notebooks/</code></a>)</td>
+</tr>
 <tr>
 <td>The GTM argument on one page</td>
 <td><a href="docs/gtm/01-trekion-gtm-brief/"><code>docs/gtm/01-trekion-gtm-brief.md</code></a></td>
@@ -1812,6 +1820,8 @@
 <h2 id="repository-layout">Repository layout<a class="headerlink" href="#repository-layout" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>.
 ├── README.md
+├── dashboard/                Sim Atlas: interactive dashboard (Vite + React), site root
+├── notebooks/                marimo notebook over data/ and references/
 ├── docs/
 │   ├── gtm/                  Trekion-specific GTM brief, ICP, battlecards, accounts
 │   │   └── personas/         One playbook per decision maker in a sim/eval purchase
@@ -1825,7 +1835,9 @@
 ├── research-notes/           8 raw research notes (fact/estimate/opinion tagged)
 ├── scripts/
 │   ├── build_data.py         Rebuilds data/tables and references from the markdown
-│   └── build_site.py         Assembles the GitHub Pages site (MkDocs)
+│   ├── build_site.py         Assembles the research library (MkDocs)
+│   ├── build_dashboard_data.py  Feeds the dashboard from data/
+│   └── build_pages.sh        Builds dashboard + library into public/
 ├── mkdocs.yml                Site configuration
 ├── .github/workflows/        Builds and deploys the site on every push to main
 └── CHANGELOG.md
@@ -1856,9 +1868,9 @@
 <h2 id="rebuilding-the-data-and-the-website">Rebuilding the data and the website<a class="headerlink" href="#rebuilding-the-data-and-the-website" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>python3<span class="w"> </span>scripts/build_data.py<span class="w">              </span><span class="c1"># tables + references (standard library only)</span>
 pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>requirements-docs.txt
-python3<span class="w"> </span>scripts/build_site.py<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>mkdocs<span class="w"> </span>serve<span class="w">   </span><span class="c1"># preview the site at localhost:8000</span>
+bash<span class="w"> </span>scripts/build_pages.sh<span class="w">                </span><span class="c1"># dashboard at public/, library at public/library/</span>
 </code></pre></div>
-<p>Edit the markdown, not the generated files. The website rebuilds automatically on every push to <code>main</code> and is served from the <code>gh-pages</code> branch.</p>
+<p>Edit the markdown and <code>data/</code>, not the generated files. The site rebuilds on every push to <code>main</code> and is served from the <code>gh-pages</code> branch.</p>
 <h2 id="maintainer">Maintainer<a class="headerlink" href="#maintainer" title="Permanent link">&para;</a></h2>
 <p><a href="https://github.com/patronofalltrades">@patronofalltrades</a></p>
 

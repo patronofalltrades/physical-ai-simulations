@@ -1519,6 +1519,28 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#2026-12-09-dashboard-redesign-and-marimo-notebook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2026-12-09: dashboard redesign and marimo notebook
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2026-12-09-sim-atlas-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2026-12-09: Sim Atlas dashboard
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#2026-12-08-persona-playbooks-and-website" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1575,6 +1597,28 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#2026-12-09-dashboard-redesign-and-marimo-notebook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2026-12-09: dashboard redesign and marimo notebook
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2026-12-09-sim-atlas-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2026-12-09: Sim Atlas dashboard
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#2026-12-08-persona-playbooks-and-website" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1614,6 +1658,21 @@
 
 
 <h1 id="changelog">Changelog<a class="headerlink" href="#changelog" title="Permanent link">&para;</a></h1>
+<h2 id="2026-12-09-dashboard-redesign-and-marimo-notebook">2026-12-09: dashboard redesign and marimo notebook<a class="headerlink" href="#2026-12-09-dashboard-redesign-and-marimo-notebook" title="Permanent link">&para;</a></h2>
+<ul>
+<li>New design language: Indigo Harbor theme tokens (21st.dev, by @serafimcloud), Inter, 0.5rem radius, light and dark.</li>
+<li>Layout rebuilt as a data catalog in the style of OpenMetadata: global ⌘K search, Explore with asset-type facets and filters, an asset page per item (header meta row, Overview / Evidence &amp; sources / Related tabs), a Lineage view of the stack with an Impact analysis table, and an Insights page.</li>
+<li>Charts moved to Vega-Lite 6.4.2 through vega-embed and vega-tooltip, following marimo's chart stack (pinned commit fa0eeff); every chart has a table view. Chart colours pass a colour-blind safety check in both themes.</li>
+<li><code>notebooks/sim_atlas.py</code>: a marimo notebook over the same data (key numbers, sources by domain, papers, companies, confidence).</li>
+</ul>
+<h2 id="2026-12-09-sim-atlas-dashboard">2026-12-09: Sim Atlas dashboard<a class="headerlink" href="#2026-12-09-sim-atlas-dashboard" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Interactive dashboard at the site root (<code>dashboard/</code>), built from the Research Atlas base and merged with the Claude report: stack explorer, sim-to-real correlation plot, market and cost charts, 49 papers, 32 leaders, 25 companies, ranked offers and persona links.</li>
+<li>Placeholder "4-model consensus" replaced with real report coverage (Claude, ChatGPT); Gemini and Grok shown as not loaded.</li>
+<li>All arXiv IDs and key links from the Atlas base re-checked.</li>
+<li>Design system from ui-ux-pro-max (<code>dashboard/design-system/</code>), motion rules from Emil Kowalski's skills; light/dark, keyboard and reduced-motion support.</li>
+<li>Research library moved to <code>/library/</code>; <code>scripts/build_pages.sh</code> builds both; deploy workflow updated.</li>
+</ul>
 <h2 id="2026-12-08-persona-playbooks-and-website">2026-12-08: persona playbooks and website<a class="headerlink" href="#2026-12-08-persona-playbooks-and-website" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Seven persona playbooks in <code>docs/gtm/personas/</code>: robotics CEO/founder, CTO/VP Engineering, robot learning/eval lead, VP Deployment/field ops, operations/automation director, systems integrator, safety/compliance and certifiers, plus a buying-committee map.</li>
