@@ -15,3 +15,7 @@ venv/
 scratch/
 *.local.*
 .env
+
+# Generated site
+site_src/
+site/

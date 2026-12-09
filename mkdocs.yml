@@ -1,0 +1,83 @@
+site_name: Physical AI Simulation · Market Intelligence
+site_description: Robotics simulation market research and GTM playbooks for Trekion (as of Dec 2026)
+site_url: https://patronofalltrades.github.io/physical-ai-simulations/
+repo_url: https://github.com/patronofalltrades/physical-ai-simulations
+repo_name: patronofalltrades/physical-ai-simulations
+edit_uri: ""
+docs_dir: site_src
+site_dir: site
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue grey
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue grey
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - toc.follow
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+
+nav:
+  - Home: README.md
+  - GTM playbook:
+      - GTM brief: docs/gtm/01-trekion-gtm-brief.md
+      - ICP and segments: docs/gtm/02-icp-and-segments.md
+      - Competitive battlecards: docs/gtm/03-competitive-battlecards.md
+      - Target accounts and 30-day plan: docs/gtm/04-target-accounts-and-plan.md
+  - Personas:
+      - Buying committee: docs/gtm/personas/README.md
+      - CEO / founder: docs/gtm/personas/01-robotics-ceo-founder.md
+      - CTO / VP Engineering: docs/gtm/personas/02-cto-vp-engineering.md
+      - Robot learning / eval lead: docs/gtm/personas/03-head-of-robot-learning-eval.md
+      - VP Deployment / field ops: docs/gtm/personas/04-vp-deployment-field-ops.md
+      - Operations / automation director: docs/gtm/personas/05-operations-automation-director.md
+      - Systems integrator: docs/gtm/personas/06-systems-integrator.md
+      - Safety, compliance and certifiers: docs/gtm/personas/07-safety-compliance-certifier.md
+  - Full report: docs/report/robotics-simulation-market-report.md
+  - Data:
+      - Overview: data/README.md
+      - Key numbers: data/key-numbers.md
+      - Report tables: data/tables/README.md
+  - Sources:
+      - Bibliography: references/bibliography.md
+      - Research notes: research-notes/README.md
+      - Stack and approaches: research-notes/stack-and-approaches.md
+      - Platform and industrial vendors: research-notes/platform-and-industrial-vendors.md
+      - Startups, labs and investors: research-notes/startups-labs-investors.md
+      - Technology landscape: research-notes/technology-landscape.md
+      - Unit economics and market size: research-notes/unit-economics-market-size.md
+      - Eval-layer gaps: research-notes/eval-layer-gaps.md
+      - Papers: research-notes/papers.md
+      - Opinion leaders: research-notes/opinion-leaders.md
+  - Changelog: CHANGELOG.md
+
+not_in_nav: |
+  /data/tables/*.md

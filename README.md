@@ -2,6 +2,8 @@
 
 Research base on the robotics simulation market (physics simulators, synthetic data, digital twins, sim-to-real, world models, and policy evaluation), organised for go-to-market work at [Trekion](https://trekion.ai/), a "failure intelligence for physical AI" company.
 
+**Website:** https://patronofalltrades.github.io/physical-ai-simulations/
+
 **As of December 8, 2026.** Every number links to its source and carries a label: **[Fact]**, **[Est]** (estimate or calculation) or **[Opinion]**, with confidence **H/M/L**. Sources older than 12 months are tagged **[>12mo]**.
 
 ## The headline
@@ -23,6 +25,7 @@ Trekion's public product (site twins, failure-case eval, sim-calibrated syntheti
 | Who to sell to, personas, discovery questions | [`docs/gtm/02-icp-and-segments.md`](docs/gtm/02-icp-and-segments.md) |
 | How to position against NVIDIA, Lightwheel, Bifrost, Antioch, Applied Intuition… | [`docs/gtm/03-competitive-battlecards.md`](docs/gtm/03-competitive-battlecards.md) |
 | Named accounts, partners, and a 30-day GTM test | [`docs/gtm/04-target-accounts-and-plan.md`](docs/gtm/04-target-accounts-and-plan.md) |
+| A playbook per decision maker (CEO, CTO, eval lead, VP Deployment, operations director, integrator, safety/certifier) | [`docs/gtm/personas/`](docs/gtm/personas/README.md) |
 | Numbers for a deck or an email | [`data/key-numbers.csv`](data/key-numbers.csv) |
 | The full sourced report (9 sections, ~13k words) | [`docs/report/robotics-simulation-market-report.md`](docs/report/robotics-simulation-market-report.md) |
 | Every table from the report as CSV | [`data/tables/`](data/tables/) |
@@ -36,6 +39,7 @@ Trekion's public product (site twins, failure-case eval, sim-calibrated syntheti
 ├── README.md
 ├── docs/
 │   ├── gtm/                  Trekion-specific GTM brief, ICP, battlecards, accounts
+│   │   └── personas/         One playbook per decision maker in a sim/eval purchase
 │   └── report/               Full market report (source of truth for numbers)
 ├── data/
 │   ├── key-numbers.csv       Curated, sourced figures with confidence and GTM use
@@ -45,7 +49,10 @@ Trekion's public product (site twins, failure-case eval, sim-calibrated syntheti
 │   └── sources.csv           Same, machine-readable
 ├── research-notes/           8 raw research notes (fact/estimate/opinion tagged)
 ├── scripts/
-│   └── build_data.py         Rebuilds data/tables and references from the markdown
+│   ├── build_data.py         Rebuilds data/tables and references from the markdown
+│   └── build_site.py         Assembles the GitHub Pages site (MkDocs)
+├── mkdocs.yml                Site configuration
+├── .github/workflows/        Builds and deploys the site on every push to main
 └── CHANGELOG.md
 ```
 
@@ -75,13 +82,15 @@ Eight parallel research tracks on 2026-12-08 (stack and approaches, platform ven
 - **Trekion facts come only from its public website, LinkedIn and Crunchbase.** Nothing here reflects internal Trekion data or plans.
 - **Biggest evidence gaps:** facility-scale twin build times, AMR fleet sim-vs-actual data, notified-body procedures for ML safety functions, and public prices for real-robot eval as a service.
 
-## Rebuilding the data
+## Rebuilding the data and the website
 
 ```bash
-python3 scripts/build_data.py   # standard library only
+python3 scripts/build_data.py              # tables + references (standard library only)
+pip install -r requirements-docs.txt
+python3 scripts/build_site.py && mkdocs serve   # preview the site at localhost:8000
 ```
 
-Regenerates `data/tables/*.csv` and `references/*` from the report and notes. Edit the markdown, not the generated files.
+Edit the markdown, not the generated files. The website rebuilds automatically on every push to `main` and is served from the `gh-pages` branch.
 
 ## Maintainer
 
