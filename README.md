@@ -2,7 +2,7 @@
 
 Research base on the robotics simulation market (physics simulators, synthetic data, digital twins, sim-to-real, world models, and policy evaluation), organised for go-to-market work at [Trekion](https://trekion.ai/), a "failure intelligence for physical AI" company.
 
-**Website:** https://patronofalltrades.github.io/physical-ai-simulations/
+**Dashboard:** https://patronofalltrades.github.io/physical-ai-simulations/ · **Research library:** https://patronofalltrades.github.io/physical-ai-simulations/library/
 
 **As of December 8, 2026.** Every number links to its source and carries a label: **[Fact]**, **[Est]** (estimate or calculation) or **[Opinion]**, with confidence **H/M/L**. Sources older than 12 months are tagged **[>12mo]**.
 
@@ -21,6 +21,7 @@ Trekion's public product (site twins, failure-case eval, sim-calibrated syntheti
 
 | If you need… | Open |
 |---|---|
+| An interactive overview: stack, sim-to-real evidence, market, players, papers, GTM | [Sim Atlas dashboard](https://patronofalltrades.github.io/physical-ai-simulations/) ([`dashboard/`](dashboard/README.md)) |
 | The GTM argument on one page | [`docs/gtm/01-trekion-gtm-brief.md`](docs/gtm/01-trekion-gtm-brief.md) |
 | Who to sell to, personas, discovery questions | [`docs/gtm/02-icp-and-segments.md`](docs/gtm/02-icp-and-segments.md) |
 | How to position against NVIDIA, Lightwheel, Bifrost, Antioch, Applied Intuition… | [`docs/gtm/03-competitive-battlecards.md`](docs/gtm/03-competitive-battlecards.md) |
@@ -37,6 +38,7 @@ Trekion's public product (site twins, failure-case eval, sim-calibrated syntheti
 ```
 .
 ├── README.md
+├── dashboard/                Sim Atlas: interactive dashboard (Vite + React), site root
 ├── docs/
 │   ├── gtm/                  Trekion-specific GTM brief, ICP, battlecards, accounts
 │   │   └── personas/         One playbook per decision maker in a sim/eval purchase
@@ -50,7 +52,9 @@ Trekion's public product (site twins, failure-case eval, sim-calibrated syntheti
 ├── research-notes/           8 raw research notes (fact/estimate/opinion tagged)
 ├── scripts/
 │   ├── build_data.py         Rebuilds data/tables and references from the markdown
-│   └── build_site.py         Assembles the GitHub Pages site (MkDocs)
+│   ├── build_site.py         Assembles the research library (MkDocs)
+│   ├── build_dashboard_data.py  Feeds the dashboard from data/
+│   └── build_pages.sh        Builds dashboard + library into public/
 ├── mkdocs.yml                Site configuration
 ├── .github/workflows/        Builds and deploys the site on every push to main
 └── CHANGELOG.md
@@ -87,10 +91,10 @@ Eight parallel research tracks on 2026-12-08 (stack and approaches, platform ven
 ```bash
 python3 scripts/build_data.py              # tables + references (standard library only)
 pip install -r requirements-docs.txt
-python3 scripts/build_site.py && mkdocs serve   # preview the site at localhost:8000
+bash scripts/build_pages.sh                # dashboard at public/, library at public/library/
 ```
 
-Edit the markdown, not the generated files. The website rebuilds automatically on every push to `main` and is served from the `gh-pages` branch.
+Edit the markdown and `data/`, not the generated files. The site rebuilds on every push to `main` and is served from the `gh-pages` branch.
 
 ## Maintainer
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-09: Sim Atlas dashboard
+
+- Interactive dashboard at the site root (`dashboard/`), built from the Research Atlas base and merged with the Claude report: stack explorer, sim-to-real correlation plot, market and cost charts, 49 papers, 32 leaders, 25 companies, ranked offers and persona links.
+- Placeholder "4-model consensus" replaced with real report coverage (Claude, ChatGPT); Gemini and Grok shown as not loaded.
+- All arXiv IDs and key links from the Atlas base re-checked.
+- Design system from ui-ux-pro-max (`dashboard/design-system/`), motion rules from Emil Kowalski's skills; light/dark, keyboard and reduced-motion support.
+- Research library moved to `/library/`; `scripts/build_pages.sh` builds both; deploy workflow updated.
+
 ## 2026-12-08: persona playbooks and website
 
 - Seven persona playbooks in `docs/gtm/personas/`: robotics CEO/founder, CTO/VP Engineering, robot learning/eval lead, VP Deployment/field ops, operations/automation director, systems integrator, safety/compliance and certifiers, plus a buying-committee map.

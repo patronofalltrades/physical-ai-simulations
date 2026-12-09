@@ -1,0 +1,1113 @@
+{
+ "generatedFrom": "data/key-numbers.csv + data/tables (report sections 6–8)",
+ "keyNumbers": [
+  {
+   "theme": "pricing",
+   "metric": "NVIDIA Omniverse licence for production use",
+   "value": "Free since May 2026 (product page still lists $4500/GPU/yr: conflict)",
+   "asOf": "2026-07",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://docs.omniverse.nvidia.com/ov/latest/common/NVIDIA_Omniverse_License_Agreement.html",
+   "use": "Never sell seats; price outcomes"
+  },
+  {
+   "theme": "pricing",
+   "metric": "NVIDIA AI Enterprise list price",
+   "value": "$4500 per GPU per year or ~$1 per GPU-hour on marketplaces",
+   "asOf": "2026",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://docs.nvidia.com/ai-enterprise/planning-resource/licensing-guide/pricing/",
+   "use": "Worst-case licence cost if hosting Isaac Sim as a service"
+  },
+  {
+   "theme": "pricing",
+   "metric": "Bifrost Manifold hosted sim eval",
+   "value": "$6 per GPU-hour",
+   "asOf": "2026-08",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://docs.manifold.bifrost.ai/pricing",
+   "use": "Commodity price floor for sim eval"
+  },
+  {
+   "theme": "pricing",
+   "metric": "Siemens Process Simulate X",
+   "value": "EUR 10096-21606 per user per year",
+   "asOf": "2026",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://www.siemens.com/en-gb/products/tecnomatix/offerings/compare-process-simulate-x-software/",
+   "use": "Industrial buyers already pay for simulation seats"
+  },
+  {
+   "theme": "pricing",
+   "metric": "Visual Components Premium",
+   "value": "EUR 13000 per year",
+   "asOf": "2026",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://www.visualcomponents.com/blog/manufacturing-simulation-software-what-to-look-for-in-2026/",
+   "use": "Industrial seat benchmark"
+  },
+  {
+   "theme": "pricing",
+   "metric": "RoboDK Professional",
+   "value": "$3995 perpetual + $1500/yr maintenance",
+   "asOf": "2026",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://robodk.com/pricing",
+   "use": "Low-end seat benchmark"
+  },
+  {
+   "theme": "pricing",
+   "metric": "SimReady 3D assets",
+   "value": "~$50-190 per object",
+   "asOf": "2026",
+   "label": "Fact",
+   "confidence": "M",
+   "sourceUrl": "https://simready.com/",
+   "use": "Assets are commoditised; not the headline"
+  },
+  {
+   "theme": "pricing",
+   "metric": "Warehouse spatial digital twin (consultancy)",
+   "value": "$80k-200k + $3k-8k/month; 10-16 weeks",
+   "asOf": "2026",
+   "label": "Est",
+   "confidence": "M",
+   "sourceUrl": "https://silentinfotech.com/blog/technology-solution-14/digital-twin-cost-771",
+   "use": "Anchor for site-twin pricing"
+  },
+  {
+   "theme": "pricing",
+   "metric": "Facility digital twin (plant scale)",
+   "value": "$500k-2M+; 15-20% of build per year to maintain",
+   "asOf": "2026",
+   "label": "Est",
+   "confidence": "M",
+   "sourceUrl": "https://gradion.com/en/blog/digital-twin-manufacturing-cost-roi",
+   "use": "Upper anchor for site-twin pricing"
+  },
+  {
+   "theme": "compute",
+   "metric": "H100 on-demand price range",
+   "value": "$2.00 (cheapest) to $12.29 (Azure) per GPU-hour",
+   "asOf": "2026",
+   "label": "Fact",
+   "confidence": "M",
+   "sourceUrl": "https://datacentercensus.com/gpu-prices",
+   "use": "Margins depend on reserved neocloud capacity"
+  },
+  {
+   "theme": "compute",
+   "metric": "Locomotion policy training in Isaac Lab",
+   "value": "~4 h on RTX 4090 (~$7-13)",
+   "asOf": "2025",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://developer.nvidia.com/blog/closing-the-sim-to-real-gap-training-spot-quadruped-locomotion-with-nvidia-isaac-lab/",
+   "use": "Sim training of skills is cheap"
+  },
+  {
+   "theme": "compute",
+   "metric": "World-model replication of RoboArena leaderboard",
+   "value": "~100 H100-hours (~$220-690)",
+   "asOf": "2026-07",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://arxiv.org/html/2607.01060v4",
+   "use": "Cost of a sim-based audit is low; value is in proof"
+  },
+  {
+   "theme": "data",
+   "metric": "Managed teleop data (APAC)",
+   "value": "$15-30 single-arm; $40-80 bimanual; $80-150 humanoid per hour",
+   "asOf": "2026",
+   "label": "Est",
+   "confidence": "M",
+   "sourceUrl": "https://www.dataxpower.com/blog/humanoid-robot-data-collection-cost",
+   "use": "Data multiplication ROI"
+  },
+  {
+   "theme": "data",
+   "metric": "US marketplace teleop list price",
+   "value": "$450/hr VR arm; $1200/hr humanoid bimanual dexterous",
+   "asOf": "2026",
+   "label": "Fact",
+   "confidence": "M",
+   "sourceUrl": "https://robottraining.jobs/research/robot-training-data-prices",
+   "use": "Upper bound of real-data cost"
+  },
+  {
+   "theme": "data",
+   "metric": "GR00T-Mimic synthetic trajectories",
+   "value": "780000 trajectories (~6500 h of demos) in 11 h",
+   "asOf": "2025",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://developer.nvidia.com/blog/building-a-synthetic-motion-generation-pipeline-for-humanoid-robot-learning/",
+   "use": "Synthetic multiplication scale"
+  },
+  {
+   "theme": "data",
+   "metric": "Real-data equivalent cost of 6500 demo hours",
+   "value": "$0.2-0.4M (operator cost) to $2.9-7.8M (US list)",
+   "asOf": "2026",
+   "label": "Est",
+   "confidence": "M",
+   "sourceUrl": "",
+   "use": "Sim vs real cost gap"
+  },
+  {
+   "theme": "eval",
+   "metric": "Real-world eval of one OpenVLA policy",
+   "value": "2500+ rollouts; 100+ human hours; 3 institutions",
+   "asOf": "2025",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://arxiv.org/html/2503.24278v2",
+   "use": "Pain of real-only evaluation"
+  },
+  {
+   "theme": "eval",
+   "metric": "Confidence interval at 50 rollouts",
+   "value": "20-30 percentage points",
+   "asOf": "2025",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://toyotaresearchinstitute.github.io/lbm1/",
+   "use": "Real evals are statistically underpowered"
+  },
+  {
+   "theme": "eval",
+   "metric": "SIMPLER sim-real correlation",
+   "value": "Pearson 0.92 (2024) to ~0.40 on 2026 VLAs",
+   "asOf": "2026-06",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://arxiv.org/html/2606.10366v1",
+   "use": "Generic benchmarks decay; continuous re-measurement wins"
+  },
+  {
+   "theme": "eval",
+   "metric": "PolaRiS real-to-sim eval",
+   "value": "r = 0.98 ranking; <20 min human effort; <1 h per scene",
+   "asOf": "2026",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://doi.org/10.15607/rss.2026.xxii.062",
+   "use": "Site-specific twins can predict rankings"
+  },
+  {
+   "theme": "eval",
+   "metric": "Veo world-model evaluator",
+   "value": "Pearson 0.86 ranking; underpredicts absolute success; 1600+ real evals",
+   "asOf": "2025-12",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://arxiv.org/html/2512.10675",
+   "use": "World models: good pre-screen; not a verdict"
+  },
+  {
+   "theme": "eval",
+   "metric": "Dyna lab-to-site gap",
+   "value": "~100% in-house vs 46% (Dyna-1) / 87% (Dyna-2) at unseen customer sites",
+   "asOf": "2026-08",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://www.dyna.co/dyna-2",
+   "use": "Core pain: lab results do not hold on site"
+  },
+  {
+   "theme": "eval",
+   "metric": "Isaac Lab-Arena parallel eval speed-up",
+   "value": "40x (0.76 h vs 34.9 h)",
+   "asOf": "2026",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://developer.nvidia.com/blog/simplify-generalist-robot-policy-evaluation-in-simulation-with-nvidia-isaac-lab-arena/",
+   "use": "Free competitor capability"
+  },
+  {
+   "theme": "deployment",
+   "metric": "Ferrero virtual commissioning",
+   "value": "Go-live in 13 weeks vs 19 (~32% faster); ~95% of errors found early",
+   "asOf": "2026",
+   "label": "Fact",
+   "confidence": "M",
+   "sourceUrl": "https://resources.sw.siemens.com/en-US/case-study-ferrero/",
+   "use": "ROI proof for site twins"
+  },
+  {
+   "theme": "market",
+   "metric": "Robotics simulation software market",
+   "value": "$598M (QY) to $1.94B (TBRC incl. services) in 2025",
+   "asOf": "2025",
+   "label": "Est",
+   "confidence": "M",
+   "sourceUrl": "https://www.qyresearch.com/reports/6128976/robotic-simulation-software",
+   "use": "Market is hundreds of millions not billions"
+  },
+  {
+   "theme": "market",
+   "metric": "Bottom-up physical-AI sim compute + tooling spend",
+   "value": "$89M-868M per year (central $300-500M)",
+   "asOf": "2026",
+   "label": "Est",
+   "confidence": "L",
+   "sourceUrl": "",
+   "use": "Sizing sanity check"
+  },
+  {
+   "theme": "market",
+   "metric": "Third-party eval and readiness pool today",
+   "value": "~$10-170M",
+   "asOf": "2026",
+   "label": "Est",
+   "confidence": "L",
+   "sourceUrl": "",
+   "use": "A market to create"
+  },
+  {
+   "theme": "market",
+   "metric": "\"Physical AI\" market estimates",
+   "value": "$0.89B (MnM) to $81.6B (GVR) in 2025 (92x apart)",
+   "asOf": "2025",
+   "label": "Est",
+   "confidence": "M",
+   "sourceUrl": "https://www.grandviewresearch.com/industry-analysis/physical-ai-market-report",
+   "use": "Avoid quoting physical-AI TAMs"
+  },
+  {
+   "theme": "market",
+   "metric": "Robotics and physical-AI VC through Q3 2026",
+   "value": "$50.4B",
+   "asOf": "2026-Q3",
+   "label": "Fact",
+   "confidence": "M",
+   "sourceUrl": "https://pitchbook.com/news/reports/q3-2026-robotics-physical-ai-report-welcome-to-wall-e-street",
+   "use": "Buyers are well funded"
+  },
+  {
+   "theme": "market",
+   "metric": "SEA warehouse automation market",
+   "value": "~$0.81B (2025)",
+   "asOf": "2025",
+   "label": "Est",
+   "confidence": "M",
+   "sourceUrl": "https://www.mordorintelligence.com/industry-reports/south-east-asia-warehouse-automation-market",
+   "use": "APAC operator segment size"
+  },
+  {
+   "theme": "margins",
+   "metric": "Software gross margin comparables",
+   "value": "PTC 84%; Ansys 89%; Unity 74%",
+   "asOf": "2025",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1810806/000181080626000011/unity-20251231.htm",
+   "use": "Target margin if scene-building is automated"
+  },
+  {
+   "theme": "sales",
+   "metric": "Industrial/AV enterprise sales cycle",
+   "value": "6-18 months",
+   "asOf": "2026",
+   "label": "Est",
+   "confidence": "M",
+   "sourceUrl": "https://sacra.com/c/applied-intuition/",
+   "use": "Start with deployers for faster cycles"
+  },
+  {
+   "theme": "competition",
+   "metric": "Applied Intuition 2025 revenue",
+   "value": "~$474M; talks at ~$30B valuation (Nov 2026)",
+   "asOf": "2026-11",
+   "label": "Fact",
+   "confidence": "M",
+   "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/applied-intuition-talks-raise-1-173653699.html",
+   "use": "Scale entrant via Dana"
+  },
+  {
+   "theme": "competition",
+   "metric": "Antioch funding",
+   "value": "$32M Series A; $40.5M total",
+   "asOf": "2026-09",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://antioch.com/blog/series-a",
+   "use": "Closest positioning overlap"
+  },
+  {
+   "theme": "competition",
+   "metric": "Lightwheel Q1 2026 orders",
+   "value": "~$100M (English PR) vs CNY 550M (~$76M) (Chinese sources): unreconciled",
+   "asOf": "2026",
+   "label": "Fact",
+   "confidence": "M",
+   "sourceUrl": "https://dclawai.com/en/reports/lightwheel-physics-ai-2026/",
+   "use": "Largest sim/data/eval competitor"
+  },
+  {
+   "theme": "regulation",
+   "metric": "EU Machinery Regulation application date",
+   "value": "20 Jan 2027 (ML safety functions in Annex I)",
+   "asOf": "2026",
+   "label": "Fact",
+   "confidence": "H",
+   "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2023/1230/2026-07-27/eng",
+   "use": "Dated demand for test evidence"
+  }
+ ],
+ "claudePapers": [
+  {
+   "title": "Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World",
+   "authors": "Tobin, Fong, et al.",
+   "venue": "IROS 2017; arXiv:1703.06907",
+   "arxivId": "1703.06907",
+   "year": 2017,
+   "theme": "Sim-to-Real",
+   "contribution": "Randomized rendering lets vision models transfer with no real images",
+   "implication": "The default recipe inside every commercial sim stack",
+   "older": true,
+   "url": "https://arxiv.org/abs/1703.06907"
+  },
+  {
+   "title": "Solving Rubik's Cube with a Robot Hand",
+   "authors": "OpenAI, Akkaya, Andrychowicz, et al.",
+   "venue": "Tech report 2019; arXiv:1910.07113",
+   "arxivId": "1910.07113",
+   "year": 2019,
+   "theme": "Sim-to-Real",
+   "contribution": "Automatic domain randomization; sim-only dexterous policy runs on a real hand",
+   "implication": "Investors still cite it as proof that sim-only can work",
+   "older": true,
+   "url": "https://arxiv.org/abs/1910.07113"
+  },
+  {
+   "title": "Learning Quadrupedal Locomotion over Challenging Terrain",
+   "authors": "Lee, Hwangbo, et al.",
+   "venue": "Science Robotics 2020; arXiv:2010.11251",
+   "arxivId": "2010.11251",
+   "year": 2020,
+   "theme": "Sim-to-Real",
+   "contribution": "Teacher-student sim RL deployed zero-shot on ANYmal",
+   "implication": "The template for the legged-robot industry",
+   "older": true,
+   "url": "https://arxiv.org/abs/2010.11251"
+  },
+  {
+   "title": "ASAP: Aligning Simulation and Real-World Physics for Learning Agile Humanoid Whole-Body Skills",
+   "authors": "He, Gao, et al.",
+   "venue": "RSS 2025; arXiv:2502.01143",
+   "arxivId": "2502.01143",
+   "year": 2025,
+   "theme": "Sim-to-Real",
+   "contribution": "Residual \"delta action\" model learned from real rollouts closes the dynamics gap",
+   "implication": "A reusable calibration layer, and evidence that calibration is a product",
+   "older": true,
+   "url": "https://arxiv.org/abs/2502.01143"
+  },
+  {
+   "title": "Sim-and-Real Co-Training: A Simple Recipe for Vision-Based Robotic Manipulation",
+   "authors": "Maddukuri, Jiang, et al.",
+   "venue": "arXiv 2025 (venue not verified); arXiv:2503.24361",
+   "arxivId": "2503.24361",
+   "year": 2025,
+   "theme": "Sim-to-Real",
+   "contribution": "Sim demos plus small real data reliably improve real manipulation",
+   "implication": "Supports sim data as a complement to teleop, not a substitute",
+   "older": true,
+   "url": "https://arxiv.org/abs/2503.24361"
+  },
+  {
+   "title": "Learning Interactive Real-World Simulators (UniSim)",
+   "authors": "Yang, Du, et al.",
+   "venue": "ICLR 2024 (per common citation); arXiv:2310.06114",
+   "arxivId": "2310.06114",
+   "year": 2024,
+   "theme": "World Models",
+   "contribution": "Action-conditioned video model as an interactive simulator",
+   "implication": "Intellectual origin of \"world model as simulator\"",
+   "older": true,
+   "url": "https://arxiv.org/abs/2310.06114"
+  },
+  {
+   "title": "Cosmos World Foundation Model Platform for Physical AI",
+   "authors": "NVIDIA: Agarwal, Ali, et al.",
+   "venue": "Tech report 2025; arXiv:2501.03575",
+   "arxivId": "2501.03575",
+   "year": 2025,
+   "theme": "World Models",
+   "contribution": "Open video world foundation models, tokenizers, data pipeline",
+   "implication": "NVIDIA's open-weight bid to own the world-model layer (1,270 citations)",
+   "older": true,
+   "url": "https://arxiv.org/abs/2501.03575"
+  },
+  {
+   "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+   "authors": "Assran, Bardes, et al. (Meta)",
+   "venue": "2025; arXiv:2506.09985",
+   "arxivId": "2506.09985",
+   "year": 2025,
+   "theme": "World Models",
+   "contribution": "Latent world model; 65–80% zero-shot pick-and-place",
+   "implication": "A rival paradigm that is cheaper to serve for planning and eval",
+   "older": true,
+   "url": "https://arxiv.org/abs/2506.09985"
+  },
+  {
+   "title": "DreamGen: Unlocking Generalization in Robot Learning through Video World Models",
+   "authors": "Jang, Ye, et al. (NVIDIA)",
+   "venue": "CoRL 2025; arXiv:2505.12705",
+   "arxivId": "2505.12705",
+   "year": 2025,
+   "theme": "World Models",
+   "contribution": "\"Neural trajectories\" teach new behaviours and environments",
+   "implication": "Shifts data-generation value from physics engines to world models",
+   "older": true,
+   "url": "https://arxiv.org/abs/2505.12705"
+  },
+  {
+   "title": "MuJoCo: A physics engine for model-based control",
+   "authors": "Todorov, Erez, Tassa",
+   "venue": "IROS 2012; doi:10.1109/IROS.2012.6386109",
+   "arxivId": "2012.63861",
+   "year": 2012,
+   "theme": "Sim Benchmarks",
+   "contribution": "Contact-rich physics for control",
+   "implication": "Free core of Google DeepMind and now Newton (9,329 citations)",
+   "older": true,
+   "url": "https://doi.org/10.1109/IROS.2012.6386109"
+  },
+  {
+   "title": "Isaac Gym: High Performance GPU-Based Physics Simulation for Robot Learning",
+   "authors": "Makoviychuk, Wawrzyniak, et al.",
+   "venue": "NeurIPS 2021 D&B (per common citation); arXiv:2108.10470",
+   "arxivId": "2108.10470",
+   "year": 2021,
+   "theme": "Sim Benchmarks",
+   "contribution": "Physics and learning both on GPU",
+   "implication": "Started the GPU-parallel era that NVIDIA monetizes",
+   "older": true,
+   "url": "https://arxiv.org/abs/2108.10470"
+  },
+  {
+   "title": "Isaac Lab: A GPU-Accelerated Simulation Framework for Multi-Modal Robot Learning",
+   "authors": "NVIDIA: Mittal, Roth, et al.",
+   "venue": "Tech report Nov 2025; arXiv:2511.04831",
+   "arxivId": "2511.04831",
+   "year": 2025,
+   "theme": "Sim Benchmarks",
+   "contribution": "Successor to Isaac Gym with sensors, actuators, data pipelines",
+   "implication": "De facto industrial stack; its API is being copied (mjlab)",
+   "older": false,
+   "url": "https://arxiv.org/abs/2511.04831"
+  },
+  {
+   "title": "MuJoCo Playground",
+   "authors": "Zakka, Tabanpour, et al.",
+   "venue": "RSS 2025; arXiv:2502.08844",
+   "arxivId": "2502.08844",
+   "year": 2025,
+   "theme": "Sim Benchmarks",
+   "contribution": "pip install sim-to-real in minutes",
+   "implication": "Lowers the barrier for teams avoiding NVIDIA lock-in",
+   "older": true,
+   "url": "https://arxiv.org/abs/2502.08844"
+  },
+  {
+   "title": "MimicGen: A Data Generation System for Scalable Robot Learning using Human Demonstrations",
+   "authors": "Mandlekar, Nasiriany, et al.",
+   "venue": "CoRL 2023 (per common citation); arXiv:2310.17596",
+   "arxivId": "2310.17596",
+   "year": 2023,
+   "theme": "Synthetic Data",
+   "contribution": "A few demos become thousands in sim",
+   "implication": "Core of GR00T-Mimic and every demo-augmentation startup",
+   "older": true,
+   "url": "https://arxiv.org/abs/2310.17596"
+  },
+  {
+   "title": "DexMimicGen: Automated Data Generation for Bimanual Dexterous Manipulation via Imitation Learning",
+   "authors": "Jiang, Xie, et al.",
+   "venue": "ICRA 2025; arXiv:2410.24185",
+   "arxivId": "2410.24185",
+   "year": 2025,
+   "theme": "Synthetic Data",
+   "contribution": "Extends MimicGen to bimanual dexterous humanoids",
+   "implication": "Targets the most expensive teleop data",
+   "older": true,
+   "url": "https://arxiv.org/abs/2410.24185"
+  },
+  {
+   "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+   "authors": "NVIDIA: Bjorck, Castañeda, et al.",
+   "venue": "Tech report 2025; arXiv:2503.14734",
+   "arxivId": "2503.14734",
+   "year": 2025,
+   "theme": "Synthetic Data",
+   "contribution": "VLA trained on a real + video + sim + neural \"data pyramid\"",
+   "implication": "Flagship proof that synthetic data is a production input (2,248 citations)",
+   "older": true,
+   "url": "https://arxiv.org/abs/2503.14734"
+  },
+  {
+   "title": "GraspVLA: a Grasping Foundation Model Pre-trained on Billion-scale Synthetic Action Data",
+   "authors": "Deng, Yan, et al. (Galbot/PKU)",
+   "venue": "2025; arXiv:2505.03233",
+   "arxivId": "2505.03233",
+   "year": 2025,
+   "theme": "Synthetic Data",
+   "contribution": "Sim-only grasp pretraining transfers zero-shot",
+   "implication": "Chinese-ecosystem evidence that sim pretraining can ship",
+   "older": true,
+   "url": "https://arxiv.org/abs/2505.03233"
+  },
+  {
+   "title": "InternData-A1: Pioneering High-Fidelity Synthetic Data for Pre-training Generalist Policy",
+   "authors": "Tian, Yang, et al. (Shanghai AI Lab)",
+   "venue": "Nov 2025; arXiv:2511.16651",
+   "arxivId": "2511.16651",
+   "year": 2025,
+   "theme": "Synthetic Data",
+   "contribution": "Claims synthetic-only pretraining matches the π dataset",
+   "implication": "Strongest public case for sim substituting real pretraining data; needs independent replication",
+   "older": false,
+   "url": "https://arxiv.org/abs/2511.16651"
+  },
+  {
+   "title": "Reconciling Reality through Simulation: A Real-to-Sim-to-Real Approach for Robust Manipulation (RialTo)",
+   "authors": "Torne, Simeonov, et al.",
+   "venue": "RSS 2024; arXiv:2403.03949",
+   "arxivId": "2403.03949",
+   "year": 2024,
+   "theme": "Real-to-Sim Twins",
+   "contribution": "Scan → twin → RL fine-tune → deploy",
+   "implication": "Founding recipe for a \"twin per deployment site\"",
+   "older": true,
+   "url": "https://arxiv.org/abs/2403.03949"
+  },
+  {
+   "title": "SplatSim: Zero-Shot Sim2Real Transfer of RGB Manipulation Policies Using Gaussian Splatting",
+   "authors": "Qureshi, Garg, et al.",
+   "venue": "ICRA 2025; arXiv:2409.10161",
+   "arxivId": "2409.10161",
+   "year": 2025,
+   "theme": "Real-to-Sim Twins",
+   "contribution": "3DGS as the in-sim renderer",
+   "implication": "Closes the visual gap without hand-built assets",
+   "older": true,
+   "url": "https://arxiv.org/abs/2409.10161"
+  },
+  {
+   "title": "Real2Render2Real: Scaling Robot Data Without Dynamics Simulation or Robot Hardware",
+   "authors": "Yu, Fu, et al.",
+   "venue": "2025; arXiv:2505.09601",
+   "arxivId": "2505.09601",
+   "year": 2025,
+   "theme": "Real-to-Sim Twins",
+   "contribution": "Phone scan plus one human video yields training data",
+   "implication": "Low-capex data wedge; also a real-to-sim eval building block",
+   "older": true,
+   "url": "https://arxiv.org/abs/2505.09601"
+  },
+  {
+   "title": "Evaluating Real-World Robot Manipulation Policies in Simulation (SIMPLER)",
+   "authors": "Li, Hsu, et al.",
+   "venue": "CoRL 2024 (per common citation); arXiv:2405.05941",
+   "arxivId": "2405.05941",
+   "year": 2024,
+   "theme": "Policy Evaluation",
+   "contribution": "Real-matched sim rankings (Pearson 0.92)",
+   "implication": "Created the \"eval in sim\" category; its 2026 decay is our thesis",
+   "older": true,
+   "url": "https://arxiv.org/abs/2405.05941"
+  },
+  {
+   "title": "AutoEval: Autonomous Evaluation of Generalist Robot Manipulation Policies in the Real World",
+   "authors": "Zhou, Atreya, et al.",
+   "venue": "2025; arXiv:2503.24278",
+   "arxivId": "2503.24278",
+   "year": 2025,
+   "theme": "Policy Evaluation",
+   "contribution": "24/7 real eval cells, 99% less human time",
+   "implication": "The real-world cost baseline sim must beat; template for our paired-rollout cells",
+   "older": true,
+   "url": "https://arxiv.org/abs/2503.24278"
+  },
+  {
+   "title": "RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies",
+   "authors": "Atreya, Pertsch, et al.",
+   "venue": "2025; arXiv:2506.18123",
+   "arxivId": "2506.18123",
+   "year": 2025,
+   "theme": "Policy Evaluation",
+   "contribution": "Double-blind pairwise real evals across 7 institutions",
+   "implication": "Demand signal for neutral benchmarking (\"LMArena for robots\")",
+   "older": true,
+   "url": "https://arxiv.org/abs/2506.18123"
+  },
+  {
+   "title": "WorldGym: World Model as An Environment for Policy Evaluation",
+   "authors": "Quevedo, Sharma, et al.",
+   "venue": "ICLR 2026; arXiv:2506.00613",
+   "arxivId": "2506.00613",
+   "year": 2026,
+   "theme": "Policy Evaluation",
+   "contribution": "Pearson 0.78; mean success within ~3.3 pts",
+   "implication": "World model as a drop-in eval environment",
+   "older": false,
+   "url": "https://arxiv.org/abs/2506.00613"
+  },
+  {
+   "title": "Evaluating Gemini Robotics Policies in a Veo World Simulator",
+   "authors": "Gemini Robotics Team, Choromanski, et al.",
+   "venue": "Dec 11, 2025; arXiv:2512.10675",
+   "arxivId": "2512.10675",
+   "year": 2025,
+   "theme": "Policy Evaluation",
+   "contribution": "Production checkpoint ranking and safety red-teaming, 1,600+ real evals",
+   "implication": "A frontier lab legitimizing world-model eval",
+   "older": false,
+   "url": "https://arxiv.org/abs/2512.10675"
+  },
+  {
+   "title": "PolaRiS: Scalable Real-to-Sim Evaluations for Generalist Robot Policies",
+   "authors": "Jain, Zhang, et al.",
+   "venue": "RSS 2026; arXiv:2512.16881",
+   "arxivId": "2512.16881",
+   "year": 2026,
+   "theme": "Policy Evaluation",
+   "contribution": "Phone-video twins; r = 0.98 ranking, worst case 0.81",
+   "implication": "Per-customer real-to-sim eval at under an hour per scene",
+   "older": false,
+   "url": "https://arxiv.org/abs/2512.16881"
+  },
+  {
+   "title": "Interactive World Simulator for Robot Policy Training and Evaluation",
+   "authors": "Wang, Syed, et al.",
+   "venue": "RSS 2026; arXiv:2603.08546",
+   "arxivId": "2603.08546",
+   "year": 2026,
+   "theme": "Policy Evaluation",
+   "contribution": "Stable >10 min at 15 FPS on one RTX 4090",
+   "implication": "Local, cheap world-model eval",
+   "older": false,
+   "url": "https://arxiv.org/abs/2603.08546"
+  },
+  {
+   "title": "RoboWorld: Fast and Reliable Neural Simulators for Generalist Robot Policy Evaluation",
+   "authors": "Jeon, Ye, et al.",
+   "venue": "Jul 2026; arXiv:2607.01060",
+   "arxivId": "2607.01060",
+   "year": 2026,
+   "theme": "Policy Evaluation",
+   "contribution": "Pearson 0.989 vs the RoboArena leaderboard for ~100 H100-hours",
+   "implication": "Sets the cost-per-audit benchmark; self-reported, no replication",
+   "older": false,
+   "url": "https://arxiv.org/abs/2607.01060"
+  },
+  {
+   "title": "Scalable Policy Evaluation with Video World Models",
+   "authors": "Tseng, Gu, et al.",
+   "venue": "Nov 2025; arXiv:2511.11520",
+   "arxivId": "2511.11520",
+   "year": 2025,
+   "theme": "Policy Evaluation",
+   "contribution": "Action conditioning on pretrained video generators",
+   "implication": "Reuses internet video models as evaluators",
+   "older": false,
+   "url": "https://arxiv.org/abs/2511.11520"
+  }
+ ],
+ "claudeLeaders": [
+  {
+   "name": "Rev Lebaredian",
+   "contrarian": false,
+   "affiliation": "VP, Omniverse & Simulation, NVIDIA",
+   "argument": "Simulation converts compute into data; \"compute is the new data\" (GTC 2026)",
+   "posts": "GTC, LinkedIn, NVIDIA blog",
+   "url": "https://www.nvidia.com/en-us/on-demand/session/gtc26-s81598/"
+  },
+  {
+   "name": "Oliver Hsu",
+   "contrarian": false,
+   "affiliation": "a16z",
+   "argument": "Sim is the \"infrastructure layer\" with outsized leverage (a16z)",
+   "posts": "a16z essays",
+   "url": "https://a16z.com/frontier-systems-for-the-physical-world/"
+  },
+  {
+   "name": "Marco Hutter",
+   "contrarian": false,
+   "affiliation": "ETH Zurich; RAI Institute; ANYbotics",
+   "argument": "Sim-to-real RL is default for legs; careful system ID beats blind randomization (CROS2026)",
+   "posts": "Talks (IEEE RAS, GTC)",
+   "url": "https://www.youtube.com/watch?v=AeqU1-8xLI8"
+  },
+  {
+   "name": "Sergey Levine",
+   "contrarian": false,
+   "affiliation": "Physical Intelligence; UC Berkeley",
+   "argument": "Sim, video and grippers are \"sporks\"; \"real data is indispensable\" (Substack) [>12mo]",
+   "posts": "Substack, podcasts",
+   "url": "https://sergeylevine.substack.com/p/sporks-of-agi"
+  },
+  {
+   "name": "Chelsea Finn",
+   "contrarian": false,
+   "affiliation": "Physical Intelligence; Stanford",
+   "argument": "No substitute for robot experience; most positive on sim for evaluation (YC podcast)",
+   "posts": "Podcasts",
+   "url": "https://exa.ai/library/podcast/704cv1ktbwq/episode/b0r50q1xvjg"
+  },
+  {
+   "name": "Karol Hausman",
+   "contrarian": false,
+   "affiliation": "CEO, Physical Intelligence",
+   "argument": "Locomotion transfers, manipulation doesn't; deployment data becomes near-free; per a host paraphrase, sim's near-term job is evaluation (Icons)",
+   "posts": "Podcasts",
+   "url": "https://svicons.com/p/karol-hausman-physical-intelligence"
+  },
+  {
+   "name": "Ken Goldberg",
+   "contrarian": true,
+   "affiliation": "UC Berkeley; Ambi Robotics; Jacobi",
+   "argument": "\"100,000-year data gap\"; sim unreliable for manipulation (Science Robotics) [>12mo]. Now uses agentic programs rehearsed in Isaac sim on 30% of Ambi's US fleet (Berkeley News)",
+   "posts": "Science Robotics, talks",
+   "url": "https://www.science.org/doi/10.1126/scirobotics.aea7390"
+  },
+  {
+   "name": "Rodney Brooks",
+   "contrarian": true,
+   "affiliation": "CTO, Robust.AI",
+   "argument": "Humanoids learn from the wrong data; \"deployable dexterity will remain pathetic\" past 2036 (Scorecard)",
+   "posts": "rodneybrooks.com (annual Jan 1 scorecard)",
+   "url": "https://rodneybrooks.com/predictions-scorecard-2026-january-01/"
+  },
+  {
+   "name": "Lerrel Pinto",
+   "contrarian": false,
+   "affiliation": "Meta Superintelligence Labs; NYU",
+   "argument": "Teleop data is hitting a wall; learn from humans and touch (Columbia talk)",
+   "posts": "LinkedIn, talks",
+   "url": "https://cail.columbia.edu/events/2026-02-06-lerrel-pinto"
+  },
+  {
+   "name": "Shuran Song",
+   "contrarian": false,
+   "affiliation": "Stanford",
+   "argument": "Data problem is an interface problem; sim's issue is per-task setup cost (write-up)",
+   "posts": "Lectures",
+   "url": "https://jameskle.com/writes/frontiers-of-embodied-ai"
+  },
+  {
+   "name": "Jim Fan",
+   "contrarian": false,
+   "affiliation": "NVIDIA GEAR",
+   "argument": "World models are \"simulation 2.0\"; DreamDojo for RL and eval (LinkedIn)",
+   "posts": "LinkedIn, X (unverified), Sequoia talks",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7430663640707649536"
+  },
+  {
+   "name": "Yuke Zhu",
+   "contrarian": false,
+   "affiliation": "UT Austin; NVIDIA GEAR",
+   "argument": "Data pyramid; sim is \"infinite in principle, hard to scale in practice\" (slides)",
+   "posts": "ICRA talks",
+   "url": "https://ut-austin-rpl.github.io/talks/building_generalist_humanoid_robots.pdf"
+  },
+  {
+   "name": "Bernt Børnich",
+   "contrarian": false,
+   "affiliation": "CEO, 1X",
+   "argument": "World model lets NEO learn from its own video; intelligence scales with deployed robots (Business Insider)",
+   "posts": "1X blog",
+   "url": "https://www.businessinsider.com/1x-humanoid-robot-training-humans-world-models-optimus-rival-2026-1"
+  },
+  {
+   "name": "Fei-Fei Li",
+   "contrarian": false,
+   "affiliation": "EVP & Chief Scientist, AMD (after AMD's World Labs acquisition, per AMD) [Fact, M]",
+   "argument": "World models key to synthetic data; World Labs claims simulated eval preserves rankings (World Labs)",
+   "posts": "Podcasts",
+   "url": "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs"
+  },
+  {
+   "name": "Yann LeCun",
+   "contrarian": true,
+   "affiliation": "AMI Labs; NYU",
+   "argument": "Video \"world simulators\" are the wrong world model; JEPA instead (see Section 3)",
+   "posts": "LinkedIn",
+   "url": ""
+  },
+  {
+   "name": "Carolina Parada",
+   "contrarian": false,
+   "affiliation": "Head of Robotics, Google DeepMind",
+   "argument": "Teleop strongest; world models and MuJoCo used to evaluate many scenarios (Turn the Lens)",
+   "posts": "Podcasts",
+   "url": "https://castro.fm/episode/zBqehA"
+  },
+  {
+   "name": "Vincent Vanhoucke",
+   "contrarian": false,
+   "affiliation": "Waymo",
+   "argument": "AV is the reference case: testing at scale is cheaper on GPUs (TITV)",
+   "posts": "Medium essays",
+   "url": "https://exa.ai/library/podcast/gx8kn76j3y2/episode/mhwc7lgwykl"
+  },
+  {
+   "name": "Deepak Pathak",
+   "contrarian": false,
+   "affiliation": "CEO, Skild AI",
+   "argument": "No golden path; judge data by scale, diversity and closeness to the robot (keynote)",
+   "posts": "Talks",
+   "url": "https://ceointerviews.ai/interview/3445981/"
+  },
+  {
+   "name": "Pras Velagapudi / Peggy Johnson",
+   "contrarian": false,
+   "affiliation": "CTO / CEO, Agility",
+   "argument": "Sim for low-level control; skills need \"multiple nines\" from test cells and fleet data (Tech Briefs)",
+   "posts": "Trade press, A3",
+   "url": "https://www.techbriefs.com/component/content/article/55435-from-simulation-to-shop-floor-bridging-the-sim-to-real-gap-for-humanoid-robots"
+  },
+  {
+   "name": "Russ Tedrake",
+   "contrarian": false,
+   "affiliation": "CEO, Walden Robotics; MIT",
+   "argument": "Statistical rigor; blind A/B tests; sim for both benchmarking and data (TRI STEP)",
+   "posts": "LinkedIn, Walden blog",
+   "url": "https://medium.com/toyotaresearch/statistical-thinking-for-robot-policy-evaluation-from-rigorous-a-b-testing-to-effective-0ae886fbd68d"
+  },
+  {
+   "name": "Ted Xiao",
+   "contrarian": false,
+   "affiliation": "Prometheus (ex-Google DeepMind)",
+   "argument": "Loudest voice for \"scalable evaluation is the bottleneck\"; verification is the ceiling for post-training (Humanoid Hub)",
+   "posts": "X @xiao_ted, keynotes",
+   "url": "https://thehumanoidhub.com/articles/ted-xiao-post-agi-verification"
+  },
+  {
+   "name": "Chris Paxton",
+   "contrarian": false,
+   "affiliation": "Substack \"It Can Think\" (employer not confirmed)",
+   "argument": "Tabletop benchmarks are saturating; hard to get a good signal (Paxton)",
+   "posts": "Substack",
+   "url": "https://itcanthink.substack.com/p/robotics-evaluation-is-changing-fast"
+  },
+  {
+   "name": "Tanay Jaipuria",
+   "contrarian": false,
+   "affiliation": "Wing VC",
+   "argument": "Sim shouldn't be viewed as a substitute; eval and augmentation work today (Wing)",
+   "posts": "Wing blog",
+   "url": "https://www.wing.vc/content/the-simulation-stack-in-robotics"
+  },
+  {
+   "name": "Angular Ventures",
+   "contrarian": false,
+   "affiliation": "—",
+   "argument": "\"Simulation works until it doesn't\"; moat is a sim-to-real-to-sim flywheel (Angular)",
+   "posts": "Newsletter",
+   "url": "https://newsletter.angularventures.com/p/after-inference"
+  }
+ ],
+ "claudePlayers": [
+  {
+   "name": "NVIDIA",
+   "category": "Platform",
+   "rawCategory": "Platform",
+   "funding": "Public; Q3 FY27 revenue $115.8B; Edge Computing $8.2B (NVIDIA)",
+   "headcount": "n/a",
+   "customers": "See Section 2",
+   "news": "Isaac Lab 3.0 GA (Oct 2026); Isaac Lab-Arena v0.4 at CoRL (Nov 2026) (NVIDIA)",
+   "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+  },
+  {
+   "name": "Applied Intuition",
+   "category": "Eval & V&V",
+   "rawCategory": "AV sim → physical AI",
+   "funding": "$15B (Jun 2025) [>12mo]; talks at ~$30B (Nov 2026)",
+   "headcount": "Not found",
+   "customers": "18 of top 20 OEMs (Sacra est.), Isuzu, Komatsu, US DoD CDAO",
+   "news": "Dana launched Jul 2026",
+   "url": ""
+  },
+  {
+   "name": "Lightwheel",
+   "category": "Eval & V&V",
+   "rawCategory": "Sim / data / eval",
+   "funding": "CNY 1B (Mar 2026); Ant Group-led (May 2026); CNY 1B strategic (Jun 2026) (Dealroom). Valuation ~$2B (M): one source's \"$20B\" is internally inconsistent with its own CNY 14–15B and is likely a typo (DClaw; RobotScope). VC Maps lists a \"$296M Series A\" (VC Maps), a conflicting label. A reported $145M Sequoia-led Series B is [Unverified] and contradicted by all other sources (RoboticsIntl)",
+   "headcount": "Conflict: 31 insured staff (2025 registry, parent entity) vs 201–500 (platform listing) (DClaw)",
+   "customers": "NVIDIA, Google DeepMind, Figure, 1X, Samsung, Qwen (partly aggregator-sourced)",
+   "news": "RoboChallenge Table30 v2 sim counterpart with NVIDIA (Aug 2026) (RoboChallenge)",
+   "url": "https://dealroom.co/news/135539-lightwheel-raises-1-billion-yuan-strategic-round-for-physical-ai-infrast/"
+  },
+  {
+   "name": "Skild AI",
+   "category": "Robot Foundation Models",
+   "rawCategory": "Robot foundation model (sim-heavy)",
+   "funding": "~$1.4B Series C at >$14B (Jan 2026) (Business Wire)",
+   "headcount": "Not found",
+   "customers": "ABB, UR, Foxconn",
+   "news": "STEEL solver on Newton (CoRL 2026)",
+   "url": "https://www.businesswire.com/news/home/20260114335623/en/Skild-AI-Raises-%241.4B-Now-Valued-Over-%2414B"
+  },
+  {
+   "name": "Physical Intelligence",
+   "category": "Robot Foundation Models",
+   "rawCategory": "Robot foundation model",
+   "funding": "~$1B at ~$11.5B (2026); talks at ~$20B (Yahoo/Bloomberg) [Fact, M]",
+   "headcount": "Not found",
+   "customers": "Pre-revenue",
+   "news": "Real-world-first RL",
+   "url": "https://finance.yahoo.com/technology/ai/articles/physical-intelligence-talks-raise-1b-202852726.html"
+  },
+  {
+   "name": "Genesis AI",
+   "category": "Robot Foundation Models",
+   "rawCategory": "Robot FM + in-house sim",
+   "funding": "$500M Series A at $3.5B (Nov 2026) (Intelligent CIO)",
+   "headcount": "~60 (May 2026)",
+   "customers": "LG CNS partnership",
+   "news": "CEO: evaluation is the iteration bottleneck (TechCrunch)",
+   "url": "https://www.intelligentcio.com/north-america/2026/11/18/genesis-ai-raises-us500m-at-us3-5b-valuation-to-scale-general-purpose-robots/"
+  },
+  {
+   "name": "FieldAI",
+   "category": "Robot Foundation Models",
+   "rawCategory": "Robot FM",
+   "funding": "$700M at $10B (term sheet, Oct 2026) (Business Insider)",
+   "headcount": "Not found",
+   "customers": "—",
+   "news": "Uses Newton/Isaac to validate policies",
+   "url": "https://www.businessinsider.com/robotics-startup-fieldai-raises-at-10b-valuation-in-new-round-2026-10"
+  },
+  {
+   "name": "Walden Robotics",
+   "category": "Robot Foundation Models",
+   "rawCategory": "Manufacturing robots",
+   "funding": "$300M at $1.1B (Jul 2026) (Walden)",
+   "headcount": "Not found",
+   "customers": "Toyota North America plant",
+   "news": "TRI spin-out led by Tedrake",
+   "url": "https://www.waldenrobotics.com/news/walden-robotics-launches-from-stealth"
+  },
+  {
+   "name": "World Labs",
+   "category": "World-Model Labs",
+   "rawCategory": "World model",
+   "funding": "$1B (Feb 2026), ~$5–5.4B reported (Forbes); AMD acquisition closed Nov 16, 2026 (AMD) [Fact, M]",
+   "headcount": "Not found",
+   "customers": "Lightwheel; NVIDIA validation",
+   "news": "R2S2R engine (Jul 2026)",
+   "url": "https://www.forbes.com/sites/josipamajic/2026/06/30/world-model-startups-raise-3-billion-vcs-bet-beyond-llms/"
+  },
+  {
+   "name": "Decart / Odyssey / Runway / General Intuition / AMI Labs",
+   "category": "World-Model Labs",
+   "rawCategory": "World models",
+   "funding": "$300M at $4B (NeoLabs); $310M at $1.45B (Odyssey); $315M Series E (Exa); $320M at $2.3B then $220M at $6.2B (TechCrunch); $1.03B seed at $3.5B",
+   "headcount": "Not found",
+   "customers": "Toyota Ventures (Decart); NVIDIA and Berkshire Grey (Runway partners)",
+   "news": "Oasis 3 API for policy eval (Jun 2026)",
+   "url": "https://neolabs.gtmascode.dev/funding/"
+  },
+  {
+   "name": "Moonlake AI",
+   "category": "Eval & V&V",
+   "rawCategory": "World-model eval",
+   "funding": "$28M seed (Oct 2025) [>12mo]",
+   "headcount": "~25 [Est]",
+   "customers": "Electronics and logistics case studies",
+   "news": "Robotics Intelligence Index",
+   "url": ""
+  },
+  {
+   "name": "Antioch",
+   "category": "Eval & V&V",
+   "rawCategory": "Sim verifier",
+   "funding": "$32M Series A; $40.5M total (Sep 2026) (Antioch)",
+   "headcount": "Not found",
+   "customers": "Large multinationals (unnamed)",
+   "news": "Continuous eval positioning",
+   "url": "https://antioch.com/blog/series-a"
+  },
+  {
+   "name": "Bifrost",
+   "category": "Eval & V&V",
+   "rawCategory": "Synthetic data + eval",
+   "funding": "$8M Series A (Oct 2024) [>12mo]; $9.7–13.7M total (conflict)",
+   "headcount": "~30–39 [Est]",
+   "customers": "USAF, NASA, Anduril, Honda",
+   "news": "Manifold early access (Aug 2026); DexBench added (Nov 2026)",
+   "url": ""
+  },
+  {
+   "name": "Parallel Domain",
+   "category": "Synthetic Data & Real-to-Sim",
+   "rawCategory": "Synthetic data / reconstruction",
+   "funding": "$30M Series B (Nov 2022) [>12mo]",
+   "headcount": "~52 [Est]",
+   "customers": "Toyota, Woven, Zenseact",
+   "news": "PD Forma (Nov 2026)",
+   "url": ""
+  },
+  {
+   "name": "Duality AI",
+   "category": "Industrial Twins",
+   "rawCategory": "Digital twin sim",
+   "funding": "$12M Series A (Dec 2021) [>12mo]",
+   "headcount": "17–33 [Est, conflicting]",
+   "customers": "P&G, Honeywell, US Army",
+   "news": "Falcon 6.4 with MuJoCo co-sim (Nov 2026)",
+   "url": ""
+  },
+  {
+   "name": "Foretellix",
+   "category": "Eval & V&V",
+   "rawCategory": "AV V&V",
+   "funding": "$135M raised; 18% layoff (Jan 2026)",
+   "headcount": "~130 implied (calc from layoff) [Est, L]",
+   "customers": "Volvo, Daimler, Woven, Torc",
+   "news": "Halos SAFE alignment (Oct 2026)",
+   "url": ""
+  },
+  {
+   "name": "Scale AI / Encord",
+   "category": "Synthetic Data & Real-to-Sim",
+   "rawCategory": "Physical-AI data",
+   "funding": "Meta 49% at ~$29B [>12mo]; Encord $60M Series C (Feb 2026) (Encord)",
+   "headcount": "Not found",
+   "customers": "PI, Generalist, UR; Woven, Skydio",
+   "news": "Scale: 150k+ hours delivered in 2025 (Scale)",
+   "url": "https://encord.com/blog/encord-announces-60-million-series-c/"
+  },
+  {
+   "name": "Eval seeds: Robocurve, SafeWorld, Positronic, Physicl, Midcentury",
+   "category": "Eval & V&V",
+   "rawCategory": "Eval / safety / data",
+   "funding": "$10M; $12.2M; $2M; $10M; $15M (all 2026)",
+   "headcount": "3; n/f; ~7; n/f; n/f",
+   "customers": "SafeWorld: ~6 customers, two-thirds public companies",
+   "news": "The 2026 seed wave is in evaluation",
+   "url": ""
+  },
+  {
+   "name": "Siemens / Dassault",
+   "category": "Industrial Twins",
+   "rawCategory": "Industrial twins",
+   "funding": "DI software €7.2B (FY26); Dassault Industrial Innovation €753M (Q3 2026) (Dassault)",
+   "headcount": "n/a",
+   "customers": "Foxconn, HD Hyundai, KION, PepsiCo; VW/Audi",
+   "news": "Digital Twin Composer; DELMIA physical AI demos",
+   "url": "https://investor.3ds.com/news-releases/news-release-details/dassault-systemes-strong-q3-performance-improved-fy26-objectives/"
+  }
+ ]
+}

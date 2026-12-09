@@ -1,6 +1,6 @@
 site_name: Physical AI Simulation · Market Intelligence
 site_description: Robotics simulation market research and GTM playbooks for Trekion (as of Dec 2026)
-site_url: https://patronofalltrades.github.io/physical-ai-simulations/
+site_url: https://patronofalltrades.github.io/physical-ai-simulations/library/
 repo_url: https://github.com/patronofalltrades/physical-ai-simulations
 repo_name: patronofalltrades/physical-ai-simulations
 edit_uri: ""
@@ -46,6 +46,7 @@ markdown_extensions:
   - pymdownx.superfences
 
 nav:
+  - Dashboard: https://patronofalltrades.github.io/physical-ai-simulations/
   - Home: README.md
   - GTM playbook:
       - GTM brief: docs/gtm/01-trekion-gtm-brief.md

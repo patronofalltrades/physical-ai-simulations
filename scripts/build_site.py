@@ -25,7 +25,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site_src"
 REPO = "https://github.com/patronofalltrades/physical-ai-simulations"
-SKIP_DIRS = {".git", "site_src", "site", ".github", "__pycache__", "node_modules", "scripts"}
+SKIP_DIRS = {".git", "site_src", "site", "public", "dashboard", ".github", "__pycache__", "node_modules", "scripts"}
 LINK = re.compile(r"(?<!!)\[([^\]]*)\]\(([^)\s]+)\)")
 
 

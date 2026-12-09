@@ -17,16 +17,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: dashboard/package-lock.json
       - run: pip install -r requirements-docs.txt
-      - run: python3 scripts/build_data.py
-      - run: python3 scripts/build_site.py
-      - name: Build and push to gh-pages
+      - name: Build dashboard + library
+        run: bash scripts/build_pages.sh
+      - name: Publish to gh-pages
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mkdocs gh-deploy --force --strict
+          ghp-import --no-jekyll --push --force --message "Deploy site from ${GITHUB_SHA}" public
