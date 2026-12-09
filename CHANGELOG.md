@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 — workcell simulation examples
+
+- Extended the visual field guide with a TMS industrial case, four illustrative deployment cells and a guide to choosing a simulation method. Added a linked Markdown companion and refreshed the source register.
+
 ## 2026-12-08 — founding GTM field guide and deployment evidence
 
 - Added the deployment-decision report in Markdown and PDF, the 14-page visual field guide and the robotics stack diagram.

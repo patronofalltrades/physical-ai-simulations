@@ -142,7 +142,7 @@ https://simxr.tech/packs/,SIM XR,simxr.tech,report,Asset and environment costs a
 https://rigyd.com/best/3d-asset-sources-for-robotics-simulation/,Rigyd,rigyd.com,report,Asset and environment costs are services-heavy,2
 https://silentinfotech.com/blog/technology-solution-14/digital-twin-cost-771,Silent Infotech,silentinfotech.com,report,Asset and environment costs are services-heavy,4
 https://gradion.com/en/blog/digital-twin-manufacturing-cost-roi,Gradion,gradion.com,report,Asset and environment costs are services-heavy,3
-https://resources.sw.siemens.com/en-US/case-study-ferrero/,Siemens case,resources.sw.siemens.com,report,Asset and environment costs are services-heavy,2
+https://resources.sw.siemens.com/en-US/case-study-ferrero/,Siemens case,resources.sw.siemens.com,report,Asset and environment costs are services-heavy,4
 https://arxiv.org/html/2503.24278v2,AutoEval,arxiv.org,report,Evaluation cost is the clearest ROI story,7
 https://www.1x.tech/1x-world-model.pdf,1X report,1x.tech,report,Evaluation cost is the clearest ROI story,8
 https://toyotaresearchinstitute.github.io/lbm1/,TRI LBM,toyotaresearchinstitute.github.io,report,Evaluation cost is the clearest ROI story,2
@@ -727,7 +727,7 @@ https://trekion.ai/products/synthetic-data-creation,Trekion,trekion.ai,docs/repo
 https://paralleldomain.com/,Parallel Domain,paralleldomain.com,docs/report/deployment-decision.md,2. The competitive landscape,2
 https://www.bifrost.ai/company/,Company page,bifrost.ai,docs/report/deployment-decision.md,2. The competitive landscape,2
 https://www.siemens.com/en-us/products/tecnomatix/process-simulate-software/,Siemens,siemens.com,docs/report/deployment-decision.md,2. The competitive landscape,3
-https://resources.sw.siemens.com/en-GB/case-study-tms-tecnomatix/,TMS case,resources.sw.siemens.com,docs/report/deployment-decision.md,2. The competitive landscape,2
+https://resources.sw.siemens.com/en-GB/case-study-tms-tecnomatix/,TMS case,resources.sw.siemens.com,docs/report/deployment-decision.md,2. The competitive landscape,4
 https://robodk.com/blog/automated-inspection/,NASA case †,robodk.com,docs/report/deployment-decision.md,2. The competitive landscape,2
 https://www.idealworks.com/en/blog/amrs-take-a-front-seat-in-logistics-automation,BMW case,idealworks.com,docs/report/deployment-decision.md,2. The competitive landscape,3
 https://deepmind.google/models/genie/,Genie 4,deepmind.google,docs/report/deployment-decision.md,2. The competitive landscape,2
@@ -815,3 +815,6 @@ https://www.crunchbase.com/organization/trekion,Crunchbase,crunchbase.com,docs/g
 https://trekion.ai/products/environment-creation,Environment creation,trekion.ai,docs/gtm/05-first-pilot.md,What can we show on a first call?,1
 https://trekion.ai/products/simready-assets,SimReady assets,trekion.ai,docs/gtm/05-first-pilot.md,What can we show on a first call?,1
 https://trekion.ai/blog/sim-benchmark-audit,Trekion benchmark audit,trekion.ai,docs/gtm/05-first-pilot.md,What can we show on a first call?,1
+https://new.abb.com/news/detail/97670/abb-opens-state-of-the-art-robotics-mega-factory-in-shanghai,"ABB factory opening, 2022",new.abb.com,docs/gtm/06-workcell-simulation.md,Four possible first engagements,1
+https://mujoco.readthedocs.io/en/stable/computation/index.html,MuJoCo contact model,mujoco.readthedocs.io,docs/gtm/06-workcell-simulation.md,Choosing an approach,1
+https://developer.nvidia.com/isaac/sim,NVIDIA Isaac Sim,developer.nvidia.com,docs/gtm/06-workcell-simulation.md,Choosing an approach,1

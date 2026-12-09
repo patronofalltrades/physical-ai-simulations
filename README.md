@@ -4,7 +4,7 @@ A working research repository for Hanif Ramadhan’s founding GTM role at [Treki
 
 **Start with a failure the buyer can show you.** Trekion’s audit documents a simulated drawer task that passed when the wrong drawer moved. Bring that example to a first call and ask for one case the prospect’s own tests scored incorrectly. Trekion shows environment reconstruction, SimReady assets and demonstration augmentation publicly. Its evaluation page labels the product **in development**. [Benchmark audit](https://trekion.ai/blog/sim-benchmark-audit) · [Offerings](https://trekion.ai/) · [Evaluation status](https://trekion.ai/products/eval)
 
-[**Open the 14-page visual field guide**](docs/gtm/visuals/field-guide.pdf) · [**Prepare a discovery call**](docs/gtm/05-first-pilot.md) · [**Look up a sourced number**](data/key-numbers.csv)
+[**Open the 17-page visual field guide**](docs/gtm/visuals/field-guide.pdf) · [**Prepare a discovery call**](docs/gtm/05-first-pilot.md) · [**Look up a sourced number**](data/key-numbers.csv)
 
 ![Where Trekion fits between the robot OEM, data team, simulation engine and release owner](docs/gtm/visuals/robotics-stack.png)
 
@@ -13,6 +13,7 @@ A working research repository for Hanif Ramadhan’s founding GTM role at [Treki
 | What you are doing | Where to go |
 |---|---|
 | Getting up to speed across all nine sections | [Visual field guide](docs/gtm/visuals/field-guide.pdf), including a linked reading map of 27 papers |
+| Scoping simulation for a specific station | [Four workcell examples and a guide to choosing the simulation method](docs/gtm/06-workcell-simulation.md), also on pages 15–17 of the handout |
 | Preparing for a conversation with the founders | [GTM brief](docs/gtm/01-trekion-gtm-brief.md) and [first-pilot scope and product status](docs/gtm/05-first-pilot.md) |
 | Choosing between manipulation labs and industrial integrators | [Customer profiles and discovery questions](docs/gtm/02-icp-and-segments.md) and [named accounts and outreach plan](docs/gtm/04-target-accounts-and-plan.md) |
 | Understanding the buyer’s alternatives | [Competitive battlecards](docs/gtm/03-competitive-battlecards.md) and [positioning matrix](data/tables/s2-positioning-matrix.csv) |
