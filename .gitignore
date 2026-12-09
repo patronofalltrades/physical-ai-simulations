@@ -20,3 +20,6 @@ scratch/
 site_src/
 site/
 public/
+
+# marimo session cache
+__marimo__/
