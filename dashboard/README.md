@@ -30,26 +30,36 @@ npm run build                                 # type-check + production build in
 reports are not loaded, so their dots stay dashed and nothing is assumed for them. To add a report, extend
 `LOADED_REPORTS` in `src/data/types.ts` and add its flag to each item's `coverage`.
 
-## Design system
+## Design
 
-Generated with [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) and saved in
-[`design-system/sim-atlas/MASTER.md`](design-system/sim-atlas/MASTER.md): *Data-Dense Dashboard* style,
-app-shell pattern (sidebar + filterable tables + detail panel), blue primary `#1E40AF` with amber accent,
-Fira Sans / Fira Code, light and dark modes, dense spacing, subtle motion.
+**Design language:** [Indigo Harbor](https://21st.dev/@serafimcloud/themes/indigo-harbor), a shadcn/ui theme by
+@serafimcloud. Tokens are copied as-is (`src/styles.css`): primary `#19398d` / dark `#6a8dd8`, background
+`#f3f5fb` / `#050505`, border `#e3e3e3` / `#282828`, radius 0.5rem. The theme ships no font, so the UI uses Inter
+(self-hosted through `@fontsource-variable/inter`).
 
-Deliberate deviations:
+**Layout:** a data catalog in the style of [OpenMetadata](https://github.com/open-metadata/OpenMetadata):
 
-- Accent darkened from `#D97706` to `#B45309` in light mode so accent text meets 4.5:1 contrast.
-- Headings use Fira Sans (Fira Code is kept for numbers, labels and eyebrows) for readability at heading sizes.
-- Minimum text size raised to 12px (the base file used 9–11px labels).
+| View | Route | OpenMetadata pattern |
+|---|---|---|
+| Home | `#/` | Landing widgets: data-asset counts, coverage, grades |
+| Explore | `#/explore/<type>` | Asset-type facets, filter selects, result cards, summary panel (≥1536px) |
+| Asset page | `#/asset/<type>/<id>` | Breadcrumbs, header meta row, tabs, right-hand description and tags |
+| Lineage | `#/lineage` | Left-to-right lineage graph with a node preview, plus an Impact analysis table |
+| Insights | `#/insights/<tab>` | Data-insights style chart pages |
 
-Motion follows [Emil Kowalski's design-engineering skills](https://github.com/emilkowalski/skills):
+Global search opens with ⌘K (or `/`). All 166 assets come from `src/lib/catalog.ts`, which merges papers, companies,
+leaders, key numbers, approaches, offers, competitive claims and stack layers.
 
-- Custom curves only (`--ease-out: cubic-bezier(0.23, 1, 0.32, 1)`), never `ease-in`.
-- `scale(0.97)` press feedback at 160ms on every pressable element.
-- Hover effects gated behind `@media (hover: hover) and (pointer: fine)`.
-- One once-only entrance per section (opacity + 8px).
-- Tooltips at 125ms, scaling from their trigger.
-- Only `transform` and `opacity` animate.
-- Filters, sorting and theme switches are instant because they are used often.
-- `prefers-reduced-motion` keeps opacity fades and removes movement.
+**Charts:** Vega-Lite 6.4.2 rendered through `vega-embed` with `vega-tooltip`, the same stack marimo uses
+([marimo-team/marimo @ fa0eeff](https://github.com/marimo-team/marimo/tree/fa0eeffdec10cdcff076e91531fd4620df3c4d70),
+Apache-2.0). Borrowed conventions: invisible hit-target layers for easy tooltips, a ResizeObserver that re-measures
+`width: "container"` charts, theme-aware config. Specs live in `src/charts/specs.ts`; the Vega bundle is
+lazy-loaded. Every chart has a Chart / Table toggle.
+
+Chart colours: slot 1 is the Indigo Harbor primary stepped into the chart lightness band (`#3355b8` light,
+`#6a8dd8` dark), followed by a validated categorical order. Both modes pass a colour-blind separation check
+(worst adjacent ΔE 11.8 light, 10.1 dark). Some light-mode hues sit under 3:1 contrast, which is why every chart
+has a table view.
+
+Motion keeps the earlier rules from [Emil Kowalski's skills](https://github.com/emilkowalski/skills): custom ease-out
+curves, `scale(0.97)` press feedback, hover gated to fine pointers, transform and opacity only, reduced-motion support.

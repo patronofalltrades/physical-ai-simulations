@@ -22,6 +22,7 @@ Trekion's public product (site twins, failure-case eval, sim-calibrated syntheti
 | If you need… | Open |
 |---|---|
 | An interactive overview: stack, sim-to-real evidence, market, players, papers, GTM | [Sim Atlas dashboard](https://patronofalltrades.github.io/physical-ai-simulations/) ([`dashboard/`](dashboard/README.md)) |
+| To explore the data in Python | [marimo notebook](notebooks/sim_atlas.py) ([`notebooks/`](notebooks/README.md)) |
 | The GTM argument on one page | [`docs/gtm/01-trekion-gtm-brief.md`](docs/gtm/01-trekion-gtm-brief.md) |
 | Who to sell to, personas, discovery questions | [`docs/gtm/02-icp-and-segments.md`](docs/gtm/02-icp-and-segments.md) |
 | How to position against NVIDIA, Lightwheel, Bifrost, Antioch, Applied Intuition… | [`docs/gtm/03-competitive-battlecards.md`](docs/gtm/03-competitive-battlecards.md) |
@@ -39,6 +40,7 @@ Trekion's public product (site twins, failure-case eval, sim-calibrated syntheti
 .
 ├── README.md
 ├── dashboard/                Sim Atlas: interactive dashboard (Vite + React), site root
+├── notebooks/                marimo notebook over data/ and references/
 ├── docs/
 │   ├── gtm/                  Trekion-specific GTM brief, ICP, battlecards, accounts
 │   │   └── personas/         One playbook per decision maker in a sim/eval purchase
